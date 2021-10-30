@@ -1,0 +1,31 @@
+
+$PROGRAM= $PROG_PATH.'ISM_seg1.C';
+$POPULATION_SIZE=100;
+$NUMBER_OF_SEQUENCES=2;
+
+$BASE="IsmRec01-2";
+$MIGRATION= 0.01;
+$DEMES = 2;
+run();
+
+$BASE="IsmRec01-5";
+$DEMES = 5;
+run();
+
+$BASE="IsmRec1-2";
+$MIGRATION= 0.1;
+$DEMES = 2;
+run();
+
+$BASE="IsmRec1-5";
+$DEMES = 5;
+run();
+
+#$BASE="IsmRec1-10";
+#$DEMES = 10;
+#run();
+
+#$BASE="IsmRec01-10";
+#$MIGRATION= 0.01;
+#$DEMES = 10;
+#run();

@@ -1,0 +1,34 @@
+# Path to the simulation programs.
+$PROG_PATH='/home/oogasawa/bio/cichlid/simulator/island/';
+#$PROG_PATH='/usr/local/bin/';
+
+# The name of simulatior.
+#$PROGRAM= $PROG_PATH.'ISM_seg1';
+
+# Number of parallele processes.
+$NUMBER_OF_PROCESSES=1;
+
+# Number of Replications.
+$REPLICATIONS=50;
+
+# The first number of replicatation counter.
+$REP_COUNTER_STARTS_AT=1;
+
+# Base name of the output file.
+$BASE="IsmRec";
+#$FILENAME=$BASE;
+
+# Extention of the output file.
+$EXT="out";
+
+
+
+# Output file name pattern.
+# $REP is the value of the replication counter.
+#$FILENAME="$BASE.$REP.$EXT";
+
+
+$GENERATIONS      = 5000;
+$INTERVAL         = 250;
+$MUTATION         = 0.002;
+$LENGTH           = 10.0;

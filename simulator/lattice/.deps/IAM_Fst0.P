@@ -1,0 +1,270 @@
+IAM_Fst0.o: IAM_Fst0.cpp ../../cichlid/config.h /usr/include/getopt.h \
+ /usr/include/ctype.h /usr/include/features.h /usr/include/sys/cdefs.h \
+ /usr/include/gnu/stubs.h /usr/include/bits/types.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/stddef.h \
+ /usr/include/bits/pthreadtypes.h /usr/include/bits/sched.h \
+ /usr/include/endian.h /usr/include/bits/endian.h \
+ /usr/include/unistd.h /usr/include/bits/posix_opt.h \
+ /usr/include/bits/confname.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/iostream \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/iostream.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/streambuf.h \
+ /usr/include/libio.h /usr/include/_G_config.h /usr/include/wchar.h \
+ /usr/include/bits/wchar.h /usr/include/gconv.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/stdarg.h \
+ ../../cichlid/cichlid.hpp ../../cichlid/cichlid_utils.hpp \
+ ../../cichlid/utils/defs.hpp \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/climits \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/limits.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/syslimits.h \
+ /usr/include/limits.h /usr/include/bits/posix1_lim.h \
+ /usr/include/bits/local_lim.h /usr/include/linux/limits.h \
+ /usr/include/bits/posix2_lim.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/string \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/std/bastring.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cstddef \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/std/straits.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cctype \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cstring \
+ /usr/include/string.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/alloc.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_config.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_alloc.h \
+ /usr/include/stdlib.h /usr/include/sys/types.h /usr/include/time.h \
+ /usr/include/sys/select.h /usr/include/bits/select.h \
+ /usr/include/bits/sigset.h /usr/include/bits/time.h \
+ /usr/include/sys/sysmacros.h /usr/include/alloca.h \
+ /usr/include/assert.h /usr/include/pthread.h /usr/include/sched.h \
+ /usr/include/signal.h /usr/include/bits/initspin.h \
+ /usr/include/bits/sigthread.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/iterator \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_relops.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_iterator.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/std/bastring.cc \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/vector \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_algobase.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_pair.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/type_traits.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/new.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/new \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/exception \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_construct.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_uninitialized.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_vector.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_bvector.h \
+ ../../cichlid/utils/exception.hpp \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cstdio \
+ /usr/include/stdio.h /usr/include/bits/stdio_lim.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/map \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_tree.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_function.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_map.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_multimap.h \
+ ../../cichlid/utils/numerical.hpp \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cmath \
+ /usr/include/math.h /usr/include/bits/huge_val.h \
+ /usr/include/bits/mathdef.h /usr/include/bits/mathcalls.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stdexcept \
+ ../../cichlid/utils/random.hpp \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/memory \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_tempbuf.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_raw_storage_iter.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/set \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_set.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_multiset.h \
+ /home/oogasawa/local/include/gsl/gsl_math.h \
+ /home/oogasawa/local/include/gsl/gsl_sys.h \
+ /home/oogasawa/local/include/gsl/gsl_machine.h \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/float.h \
+ /home/oogasawa/local/include/gsl/gsl_precision.h \
+ /home/oogasawa/local/include/gsl/gsl_types.h \
+ /home/oogasawa/local/include/gsl/gsl_nan.h \
+ /home/oogasawa/local/include/gsl/gsl_pow_int.h \
+ /home/oogasawa/local/include/gsl/gsl_rng.h \
+ /home/oogasawa/local/include/gsl/gsl_errno.h /usr/include/errno.h \
+ /usr/include/bits/errno.h /usr/include/linux/errno.h \
+ /usr/include/asm/errno.h \
+ /home/oogasawa/local/include/gsl/gsl_randist.h \
+ ../../cichlid/utils/statistics.hpp ../../cichlid/utils/utils.hpp \
+ /home/oogasawa/local/include/gsl/gsl_roots.h \
+ ../../cichlid/utils/Array2D.hpp ../../cichlid/utils/PrintDebug.hpp \
+ ../../cichlid/utils/RCObject.hpp ../../cichlid/utils/RCPtr.hpp \
+ ../../cichlid/simul/map_func.hpp \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cstdlib \
+ ../../cichlid/simul/AbstractPopulation.hpp \
+ ../../cichlid/simul/AbstractPopulationFactory.hpp \
+ ../../cichlid/simul/Chromosome.hpp \
+ ../../cichlid/simul/GeneticElement.hpp \
+ ../../cichlid/simul/Identifiers.hpp \
+ ../../cichlid/simul/ChromosomeFactory.hpp \
+ ../../cichlid/simul/GeneticElementFactory.hpp \
+ /usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cfloat \
+ ../../cichlid/simul/Deme.hpp ../../cichlid/simul/Organism.hpp \
+ ../../cichlid/simul/DemeFactory.hpp \
+ ../../cichlid/simul/OrganismFactory.hpp ../../cichlid/simul/Gene.hpp \
+ ../../cichlid/simul/InfiniteAlleleGene.hpp \
+ ../../cichlid/simul/InfiniteAlleleGeneFactory.hpp \
+ ../../cichlid/simul/InfiniteSiteModel.hpp \
+ ../../cichlid/simul/IsmNRec.hpp \
+ ../../cichlid/simul/IsmNRecFactory.hpp ../../cichlid/simul/IsmRec.hpp \
+ ../../cichlid/simul/IsmRecFactory.hpp \
+ ../../cichlid/simul/Pedigree.hpp ../../cichlid/simul/Phenotype.hpp \
+ ../../cichlid/simul/PedigreeFactory.hpp \
+ ../../cichlid/simul/Population.hpp \
+ ../../cichlid/simul/PopulationFactory.hpp \
+ ../../cichlid/simul/SimpleDiploidFactory.hpp \
+ ../../cichlid/simul/SimpleOrganism.hpp \
+ ../../cichlid/simul/StableGene.hpp \
+ ../../cichlid/simul/StableGeneFactory.hpp
+IAM_Fst0.cpp :
+../../cichlid/config.h :
+/usr/include/getopt.h :
+/usr/include/ctype.h :
+/usr/include/features.h :
+/usr/include/sys/cdefs.h :
+/usr/include/gnu/stubs.h :
+/usr/include/bits/types.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/stddef.h :
+/usr/include/bits/pthreadtypes.h :
+/usr/include/bits/sched.h :
+/usr/include/endian.h :
+/usr/include/bits/endian.h :
+/usr/include/unistd.h :
+/usr/include/bits/posix_opt.h :
+/usr/include/bits/confname.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/iostream :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/iostream.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/streambuf.h :
+/usr/include/libio.h :
+/usr/include/_G_config.h :
+/usr/include/wchar.h :
+/usr/include/bits/wchar.h :
+/usr/include/gconv.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/stdarg.h :
+../../cichlid/cichlid.hpp :
+../../cichlid/cichlid_utils.hpp :
+../../cichlid/utils/defs.hpp :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/climits :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/limits.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/syslimits.h :
+/usr/include/limits.h :
+/usr/include/bits/posix1_lim.h :
+/usr/include/bits/local_lim.h :
+/usr/include/linux/limits.h :
+/usr/include/bits/posix2_lim.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/string :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/std/bastring.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cstddef :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/std/straits.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cctype :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cstring :
+/usr/include/string.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/alloc.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_config.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_alloc.h :
+/usr/include/stdlib.h :
+/usr/include/sys/types.h :
+/usr/include/time.h :
+/usr/include/sys/select.h :
+/usr/include/bits/select.h :
+/usr/include/bits/sigset.h :
+/usr/include/bits/time.h :
+/usr/include/sys/sysmacros.h :
+/usr/include/alloca.h :
+/usr/include/assert.h :
+/usr/include/pthread.h :
+/usr/include/sched.h :
+/usr/include/signal.h :
+/usr/include/bits/initspin.h :
+/usr/include/bits/sigthread.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/iterator :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_relops.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_iterator.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/std/bastring.cc :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/vector :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_algobase.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_pair.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/type_traits.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/new.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/new :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/exception :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_construct.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_uninitialized.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_vector.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_bvector.h :
+../../cichlid/utils/exception.hpp :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cstdio :
+/usr/include/stdio.h :
+/usr/include/bits/stdio_lim.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/map :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_tree.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_function.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_map.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_multimap.h :
+../../cichlid/utils/numerical.hpp :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cmath :
+/usr/include/math.h :
+/usr/include/bits/huge_val.h :
+/usr/include/bits/mathdef.h :
+/usr/include/bits/mathcalls.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stdexcept :
+../../cichlid/utils/random.hpp :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/memory :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_tempbuf.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_raw_storage_iter.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/set :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_set.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/stl_multiset.h :
+/home/oogasawa/local/include/gsl/gsl_math.h :
+/home/oogasawa/local/include/gsl/gsl_sys.h :
+/home/oogasawa/local/include/gsl/gsl_machine.h :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/include/float.h :
+/home/oogasawa/local/include/gsl/gsl_precision.h :
+/home/oogasawa/local/include/gsl/gsl_types.h :
+/home/oogasawa/local/include/gsl/gsl_nan.h :
+/home/oogasawa/local/include/gsl/gsl_pow_int.h :
+/home/oogasawa/local/include/gsl/gsl_rng.h :
+/home/oogasawa/local/include/gsl/gsl_errno.h :
+/usr/include/errno.h :
+/usr/include/bits/errno.h :
+/usr/include/linux/errno.h :
+/usr/include/asm/errno.h :
+/home/oogasawa/local/include/gsl/gsl_randist.h :
+../../cichlid/utils/statistics.hpp :
+../../cichlid/utils/utils.hpp :
+/home/oogasawa/local/include/gsl/gsl_roots.h :
+../../cichlid/utils/Array2D.hpp :
+../../cichlid/utils/PrintDebug.hpp :
+../../cichlid/utils/RCObject.hpp :
+../../cichlid/utils/RCPtr.hpp :
+../../cichlid/simul/map_func.hpp :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cstdlib :
+../../cichlid/simul/AbstractPopulation.hpp :
+../../cichlid/simul/AbstractPopulationFactory.hpp :
+../../cichlid/simul/Chromosome.hpp :
+../../cichlid/simul/GeneticElement.hpp :
+../../cichlid/simul/Identifiers.hpp :
+../../cichlid/simul/ChromosomeFactory.hpp :
+../../cichlid/simul/GeneticElementFactory.hpp :
+/usr/lib/gcc-lib/i386-redhat-linux/2.95.3/../../../../include/g++-3/cfloat :
+../../cichlid/simul/Deme.hpp :
+../../cichlid/simul/Organism.hpp :
+../../cichlid/simul/DemeFactory.hpp :
+../../cichlid/simul/OrganismFactory.hpp :
+../../cichlid/simul/Gene.hpp :
+../../cichlid/simul/InfiniteAlleleGene.hpp :
+../../cichlid/simul/InfiniteAlleleGeneFactory.hpp :
+../../cichlid/simul/InfiniteSiteModel.hpp :
+../../cichlid/simul/IsmNRec.hpp :
+../../cichlid/simul/IsmNRecFactory.hpp :
+../../cichlid/simul/IsmRec.hpp :
+../../cichlid/simul/IsmRecFactory.hpp :
+../../cichlid/simul/Pedigree.hpp :
+../../cichlid/simul/Phenotype.hpp :
+../../cichlid/simul/PedigreeFactory.hpp :
+../../cichlid/simul/Population.hpp :
+../../cichlid/simul/PopulationFactory.hpp :
+../../cichlid/simul/SimpleDiploidFactory.hpp :
+../../cichlid/simul/SimpleOrganism.hpp :
+../../cichlid/simul/StableGene.hpp :
+../../cichlid/simul/StableGeneFactory.hpp :

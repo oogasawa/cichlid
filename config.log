@@ -1,0 +1,122 @@
+This file contains any messages produced by compilers while
+running configure, to aid debugging if configure makes a mistake.
+
+configure:731: checking for a BSD compatible install
+configure:784: checking whether build environment is sane
+configure:841: checking whether make sets ${MAKE}
+configure:887: checking for working aclocal
+configure:900: checking for working autoconf
+configure:913: checking for working automake
+configure:926: checking for working autoheader
+configure:939: checking for working makeinfo
+configure:954: checking whether make sets ${MAKE}
+configure:992: checking for a BSD compatible install
+configure:1047: checking for gcc
+configure:1160: checking whether the C compiler (gcc  ) works
+configure:1176: gcc -o conftest    conftest.c  1>&5
+configure:1202: checking whether the C compiler (gcc  ) is a cross-compiler
+configure:1207: checking whether we are using GNU C
+configure:1216: gcc -E conftest.c
+configure:1235: checking whether gcc accepts -g
+configure:1271: checking for c++
+configure:1303: checking whether the C++ compiler (c++  ) works
+configure:1319: c++ -o conftest    conftest.C  1>&5
+configure:1345: checking whether the C++ compiler (c++  ) is a cross-compiler
+configure:1350: checking whether we are using GNU C++
+configure:1359: c++ -E conftest.C
+configure:1378: checking whether c++ accepts -g
+configure:1419: checking for ranlib
+configure:1447: checking for Cygwin environment
+configure:1463: c++ -c -g -O2  conftest.C 1>&5
+configure: In function `int main()':
+configure:1459: `__CYGWIN32__' undeclared (first use this function)
+configure:1459: (Each undeclared identifier is reported only once
+configure:1459: for each function it appears in.)
+configure: failed program was:
+#line 1452 "configure"
+#include "confdefs.h"
+
+int main() {
+
+#ifndef __CYGWIN__
+#define __CYGWIN__ __CYGWIN32__
+#endif
+return __CYGWIN__;
+; return 0; }
+configure:1480: checking for mingw32 environment
+configure:1492: c++ -c -g -O2  conftest.C 1>&5
+configure: In function `int main()':
+configure:1488: `__MINGW32__' undeclared (first use this function)
+configure:1488: (Each undeclared identifier is reported only once
+configure:1488: for each function it appears in.)
+configure: failed program was:
+#line 1485 "configure"
+#include "confdefs.h"
+
+int main() {
+return __MINGW32__;
+; return 0; }
+configure:1509: checking how to run the C++ preprocessor
+configure:1527: c++ -E  conftest.C >/dev/null 2>conftest.out
+configure:1627: checking host system type
+configure:1648: checking build system type
+configure:1677: checking for ld used by GCC
+configure:1745: checking if the linker (/usr/bin/ld) is GNU ld
+GNU ld version 2.11.90.0.8 (with BFD 2.11.90.0.8)
+configure:1762: checking for /usr/bin/ld option to reload object files
+configure:1774: checking for BSD-compatible nm
+configure:1812: checking whether ln -s works
+configure:1833: checking how to recognise dependant libraries
+configure:2006: checking for object suffix
+configure:2012: c++ -c -g -O2  conftest.C 1>&5
+configure:2032: checking for executable suffix
+configure:2042: c++ -o conftest -g -O2   conftest.C  1>&5
+configure:2073: checking command to parse /usr/bin/nm -B output
+configure:2149: c++ -c -g -O2  conftest.C 1>&5
+configure:2152: /usr/bin/nm -B conftest.o | sed -n -e 's/^.*[ ]\([ABCDGISTW][ABCDGISTW]*\)[ ][ ]*\(\)\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2\3 \3/p' > conftest.nm
+configure:2203: c++ -o conftest.C -g -O2   conftest.C conftstm.o 1>&5
+configure:2149: c++ -c -g -O2  conftest.C 1>&5
+configure:2152: /usr/bin/nm -B conftest.o | sed -n -e 's/^.*[ ]\([ABCDGISTW][ABCDGISTW]*\)[ ][ ]*\(_\)\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2\3 \3/p' > conftest.nm
+cannot run sed -n -e 's/^.*[ 	]\([ABCDGISTW][ABCDGISTW]*\)[ 	][ 	]*\(_\)\([_A-Za-z][_A-Za-z0-9]*\)$/\1 \2\3 \3/p'
+configure:2249: checking for dlfcn.h
+configure:2259: c++ -E  conftest.C >/dev/null 2>conftest.out
+configure:2427: checking for ranlib
+configure:2494: checking for strip
+configure:2730: checking for objdir
+configure:2757: checking for gcc option to produce PIC
+configure:2909: checking if gcc PIC flag -fPIC works
+configure:2923: c++ -c -g -O2  conftest.C 1>&5
+configure:2975: checking if gcc static flag -static works
+configure:2990: c++ -o conftest.C -g -O2   -static conftest.C  1>&5
+configure:3017: checking if gcc supports -c -o file.o
+configure:3036: c++ -c -g -O2  conftest.C 1>&5
+Assembler messages:
+FATAL: Can't create conftest.o: Permission denied
+configure:3111: checking if we can lock with hard links
+configure:3130: checking if gcc supports -fno-rtti -fno-exceptions
+configure:3143: c++ -c -g -O2  conftest.C 1>&5
+configure:3170: checking whether the linker (/usr/bin/ld) supports shared libraries
+configure:3786: checking how to hardcode library paths into programs
+configure:3814: checking whether stripping libraries is possible
+configure:3828: checking dynamic linker characteristics
+configure:4214: checking if libtool supports shared libraries
+configure:4722: checking whether -lc should be explicitly linked in
+configure:4729: c++ -c -g -O2  conftest.C 1>&5
+configure:4742: gcc -shared conftest.o  -v -Wl,-soname -Wl,conftest -o conftest 2>&1 | grep  -lc  >/dev/null 2>&1
+configure:5321: checking whether ln -s works
+configure:5344: checking for main in -lgcc
+configure:5359: c++ -o conftest.C -g -O2   conftest.C -lgcc   1>&5
+configure:5388: checking for sin in -lm
+configure:5410: c++ -o conftest.C -g -O2   conftest.C -lm  -lgcc  1>&5
+configure:5403: warning: declaration of `char sin(...)'
+configure:5403: warning: conflicts with built-in declaration `double sin(double)'
+configure:5439: checking for main in -lcppunit
+configure:5454: c++ -o conftest.C -g -O2   conftest.C -lcppunit  -lm -lgcc  1>&5
+configure:5483: checking for main in -lgslcblas
+configure:5498: c++ -o conftest.C -g -O2   conftest.C -lgslcblas  -lcppunit -lm -lgcc  1>&5
+configure:5527: checking for main in -lgsl
+configure:5542: c++ -o conftest.C -g -O2   conftest.C -lgsl  -lgslcblas -lcppunit -lm -lgcc  1>&5
+configure:5571: checking for main in -lstdc++
+configure:5586: c++ -o conftest.C -g -O2   conftest.C -lstdc++  -lgsl -lgslcblas -lcppunit -lm -lgcc  1>&5
+configure:5619: checking for getopt.h
+configure:5629: c++ -E  conftest.C >/dev/null 2>conftest.out

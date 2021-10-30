@@ -1,0 +1,3 @@
+
+SUBDIRS=cichlid simulator calculation
+

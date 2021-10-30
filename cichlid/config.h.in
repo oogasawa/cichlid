@@ -1,0 +1,32 @@
+/* cichlid/config.h.in.  Generated automatically from configure.in by autoheader.  */
+
+/* Define if you have the <dlfcn.h> header file.  */
+#undef HAVE_DLFCN_H
+
+/* Define if you have the <getopt.h> header file.  */
+#undef HAVE_GETOPT_H
+
+/* Define if you have the cppunit library (-lcppunit).  */
+#undef HAVE_LIBCPPUNIT
+
+/* Define if you have the gcc library (-lgcc).  */
+#undef HAVE_LIBGCC
+
+/* Define if you have the gsl library (-lgsl).  */
+#undef HAVE_LIBGSL
+
+/* Define if you have the gslcblas library (-lgslcblas).  */
+#undef HAVE_LIBGSLCBLAS
+
+/* Define if you have the m library (-lm).  */
+#undef HAVE_LIBM
+
+/* Define if you have the stdc++ library (-lstdc++).  */
+#undef HAVE_LIBSTDC__
+
+/* Name of package */
+#undef PACKAGE
+
+/* Version number of package */
+#undef VERSION
+
