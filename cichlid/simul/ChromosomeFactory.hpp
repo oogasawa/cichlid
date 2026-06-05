@@ -36,7 +36,7 @@ namespace CIC {
 
     class GeneticElement;
 
-    /** ���饹Chromosome�Υե����ȥ꡼���饹��
+    /** クラスChromosomeのファクトリークラス。
      * 
      */
     class ChromosomeFactory : public GeneticElementFactory {
@@ -49,7 +49,7 @@ namespace CIC {
 
 
     protected:
-        // Factory�Υ��ԡ��ػ�
+        // Factoryのコピー禁止
         ChromosomeFactory(const ChromosomeFactory& op) {}
 
     public:
@@ -65,16 +65,16 @@ namespace CIC {
     
         GeneticElement* getInstance(const string& id);
 
-        // �ҥ��֥������Ȥδ���
+        // 子オブジェクトの管理
         /** 
-         *  ����ȥ��ᥢ����pos[cM]Υ�줿���֤ˡ�pGEP�򥻥åȤ������ΰ����Һ¤μ��̻Ҥ�id�Ȥ��롣
-         *  pGEP�ϥݥ��󥿤Ǥ��뤬���ݥ��󥿤��ؤ��Ƥ��륪�֥������ȤΥ��ԡ��ϹԤ��ʤ������ʤ��pGEF���������ԡ�������롣
-         *  pGEP���ؤ��Ƥ��륪�֥������Ȥ�ǥ��������Ȥ�����Ǥ�ϥ��饤����ȥ�����¦�ˤ��롣
-         *  �Ĥޤ�ChromosomeFactory�Υǥ��ȥ饯����pGEF���ؤ��Ƥ��륪�֥������ȤΥ���β�����Ԥ�ʤ���
+         *  セントロメアからpos[cM]離れた位置に、pGEPをセットし、その遺伝子座の識別子をidとする。
+         *  pGEPはポインタであるが、ポインタが指しているオブジェクトのコピーは行われない。すなわちpGEFは浅いコピーを受ける。
+         *  pGEPが指しているオブジェクトをデアロケートする責任はクライアントコード側にある。
+         *  つまりChromosomeFactoryのデストラクタはpGEFが指しているオブジェクトのメモリの解放を行わない。
          *  @brief A normal member function.
-         *  @param pGEP GeneticElementFactory���֥������ȤؤΥݥ��󥿡����֥������Ȥϥ��������Ȥ���Ƥ��ʤ���Фʤ�ʤ���
-         *  @param id   �����Һ¤μ���̾(������̾)
-         *  @param pos  �����Һ¤Υ���ȥ��ᥢ����ε�Υ��ñ�̤ϥ������륬������ͤ��äƤ��ɤ���
+         *  @param pGEP GeneticElementFactoryオブジェクトへのポインタ。オブジェクトはアロケートされていなければならない。
+         *  @param id   遺伝子座の識別名(遺伝子名)
+         *  @param pos  遺伝子座のセントロメアからの距離。単位はセンチモルガン。負の値を取っても良い。
          */
         void            addLocus(GeneticElementFactory* pGEF, const string& id, double pos);
 
@@ -94,18 +94,18 @@ namespace CIC {
 
         vector<int> simulRecombination(void) const;
 
-        /** �ǡ�������locusPos_����pos�򥻥åȤ��롣
-         *  ���åȤ����塢locusPos_�Ͼ���˥����Ȥ���롣
-         *  ����pos���������Ȥ�����̲����ܤ����ǤȤʤä�����������ͤȤ����֤���
-         *  @param  pos �����ξ�ΰ����Һ¤ΰ��֡�����ȥ��ᥢ�����Ȥ���ñ�̤ϥ������륬��Ȥ��롣
-         *  @return �ǡ����򥻥åȤ�����̡�����pos�������ܤ����ǤȤʤä������֤���
+        /** データメンバlocusPos_に値posをセットする。
+         *  セットした後、locusPos_は昇順にソートされる。
+         *  引数posが、ソートした結果何番目の要素となったか、を戻り値として返す。
+         *  @param  pos 染色体上の遺伝子座の位置。セントロメアを原点とし、単位はセンチモルガンとする。
+         *  @return データをセットした結果、引数posが何番目の要素となったかを返す。
          */
         index_type     _addLocusPos(double pos);
 
         /** 
-         * GeneName�Ǥ���id��theGeneNames()����Ͽ���롣
-         * theGeneNames()��˱����륤��ǥå����ξ����locusIndex_�ǡ������Ф���Ͽ���롣
-         * ���κ�locusIndex_�٥��ȥ��index���ܤ��ͤ��������롣
+         * GeneNameであるidを、theGeneNames()に登録する。
+         * theGeneNames()内に於けるインデックスの情報を、locusIndex_データメンバに登録する。
+         * その際locusIndex_ベクトルのindex番目に値を挿入する。
          * @param id        GeneName.
          * @param locIndex  An index of a locus on this chromosome.
          */

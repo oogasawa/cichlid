@@ -34,7 +34,7 @@
 namespace CIC {
     using namespace std;
 
-    /** Ǥ�ո��ۤ�Ԥ�����(Deme)��ɽ�����֥������Ȥ��������뤿���Factory���饹��
+    /** 任意交配を行う集団(Deme)を表すオブジェクトを生成するためのFactoryクラス。
      *  
      */
     class DemeFactory : public AbstractPopulationFactory {

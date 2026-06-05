@@ -8,7 +8,7 @@
 using namespace CIC;
 
 
-/* ¥³¥ó¥¹¥È¥é¥¯¥¿¤òÄ¾ÀÜ¸Æ¤Ó½Ð¤¹¡£GeneticElement¤Ïdeep copy¤µ¤ì¤Æ¤¤¤ë¤Ï¤º¡£*/
+/* ã‚³ãƒ³ã‚¹ãƒˆãƒ©ã‚¯ã‚¿ã‚’ç›´æŽ¥å‘¼ã³å‡ºã™ã€‚GeneticElementã¯deep copyã•ã‚Œã¦ã„ã‚‹ã¯ãšã€‚*/
 void
 SimpleOrganismTest::
 test_constructor1(void)
@@ -39,7 +39,7 @@ test_constructor1(void)
 
 }
 
-/* SimpleDiploidFactory¤ò»È¤Ã¤¿¡¢¥ª¥Ö¥¸¥§¥¯¥ÈÀ¸À®¤Î¥Æ¥¹¥È */
+/* SimpleDiploidFactoryã‚’ä½¿ã£ãŸã€ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆç”Ÿæˆã®ãƒ†ã‚¹ãƒˆ */
 void
 SimpleOrganismTest::
 test_getInstance1(void)
@@ -120,7 +120,7 @@ test_getInstance1(void)
 
 
 
-/* ¥Ø¥Æ¥íÀÜ¹çÂÎ¤¬ºî¤ëÇÛ¶ö»Ò¤ÎÉÑÅÙ¤¬Àµ¤·¤¤¤³¤È¤ò¥Æ¥¹¥È¤¹¤ë¡£*/
+/* ãƒ˜ãƒ†ãƒ­æŽ¥åˆä½“ãŒä½œã‚‹é…å¶å­ã®é »åº¦ãŒæ­£ã—ã„ã“ã¨ã‚’ãƒ†ã‚¹ãƒˆã™ã‚‹ã€‚*/
 
 void
 SimpleOrganismTest::
@@ -129,7 +129,7 @@ test_meiosis(void)
     try {
         const unsigned int REP=1000;
         
-        // ¥Ø¥Æ¥íÀÜ¹çÂÎ¤òºî¤ë¡£
+        // ãƒ˜ãƒ†ãƒ­æŽ¥åˆä½“ã‚’ä½œã‚‹ã€‚
         StableGeneFactory* pGF = new StableGeneFactory;
         pGF->addAllele(0, 1.0);        
         StableGeneFactory* pGF2 = new StableGeneFactory;
@@ -168,7 +168,7 @@ test_meiosis(void)
 }
 
 
-/* ¥Ø¥Æ¥íÀÜ¹çÂÎÆ±»Î¤Î¸òÇÛ¤Ë¤è¤ë»Ò¤É¤â¤ÎÈ¾¿ô¤¬¤Þ¤¿¥Ø¥Æ¥íÀÜ¹çÂÎ¤È¤Ê¤ë¤³¤È¤ò¥Æ¥¹¥È¤¹¤ë¡£*/
+/* ãƒ˜ãƒ†ãƒ­æŽ¥åˆä½“åŒå£«ã®äº¤é…ã«ã‚ˆã‚‹å­ã©ã‚‚ã®åŠæ•°ãŒã¾ãŸãƒ˜ãƒ†ãƒ­æŽ¥åˆä½“ã¨ãªã‚‹ã“ã¨ã‚’ãƒ†ã‚¹ãƒˆã™ã‚‹ã€‚*/
 
 void
 SimpleOrganismTest::
@@ -177,7 +177,7 @@ test_copulate1(void)
     try {
         const unsigned int REP=500;
 
-        // ¥Ø¥Æ¥íÀÜ¹çÂÎ¤òºî¤ë¡£
+        // ãƒ˜ãƒ†ãƒ­æŽ¥åˆä½“ã‚’ä½œã‚‹ã€‚
         StableGeneFactory* pGF = new StableGeneFactory;
         pGF->addAllele(0, 1.0);        
         StableGeneFactory* pGF2 = new StableGeneFactory;

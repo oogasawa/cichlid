@@ -90,9 +90,9 @@ namespace CIC {
     }
 
     /*
-      ����pGE�ȡ�this�Ȥδ֤��ȴ�����Ԥ����ȴ�����Ԥä���̤�������(����)���֤���
-      �Ͽ޴ؿ��Ϥ����äƤ��롣
-      ��̤������Τ�Name��this��Name��Ʊ����ΤȤʤ롣
+      引数pGEと、thisとの間で組換えを行う。組換えを行った結果の染色体(１本)を返す。
+      地図関数はが持っている。
+      結果の染色体のNameはthisのNameと同じものとなる。
     */
     GeneticElement*
     Chromosome::
@@ -114,7 +114,7 @@ namespace CIC {
             throw err;
         }        
         else {
-            // this��PHChrom�Τɤ����ͳ�褹�������Τ��֤����򥷥ߥ�졼�Ȥ��롣
+            // thisとPHChromのどちらに由来する染色体を返すかをシミュレートする。
             if (UTILS::rand_Bernoulli(0.5) == 0) {
                 ch1 = this;
                 ch2 = pHChrom;
@@ -124,10 +124,10 @@ namespace CIC {
                 ch2 = this;
             }
         
-            // �ȴ�����̵ͭ��ɽ���٥��ȥ�������롣
+            // 組換えの有無を表すベクトルを受け取る。
             vector<int> rec = pFactory_->simulRecombination();
 
-            // ������ä��٥��ȥ�򸵤ˡ������������Τ��롣
+            // 受け取ったベクトルを元に、新しい染色体を作る。
             ret = new Chromosome(Index_, pFactory_);
             for (size_type i=0; i<rec.size(); i++)
                 if (rec[i] == 0)

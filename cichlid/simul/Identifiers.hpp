@@ -33,9 +33,9 @@ namespace CIC {
     using namespace std;
 
     /** 
-     * �͡��ʥ��֥������Ȥμ��̻�(identifier)��������륯�饹�� 
-     * ���̻�(string��)�ȥ���ǥå���(index_type��)�Ȥδ֤�����Ѵ���Ԥ���
-     * Ʊ��μ��̻Ҥ˰ۤʤ륤��ǥå����򿶤뤳�ȤϤǤ��ʤ���
+     * 様々なオブジェクトの識別子(identifier)を管理するクラス。 
+     * 識別子(string型)とインデックス(index_type型)との間の相互変換を行う。
+     * 同一の識別子に異なるインデックスを振ることはできない。
      */
     class Identifiers {
 
@@ -53,35 +53,35 @@ namespace CIC {
         /// Clear all the data.
         void          clear(void) { identifiers_.clear(); }
 
-        /// Name��ä�������index���֤����⤷����id����Ͽ����Ƥ����顢����index���֤���
+        /// Nameを加え、そのindexを返す。もし既にidが登録されていたら、そのindexを返す。
         index_type     addName(const string& id);
 
-        /// ������Ϳ����줿����ǥå������б����뼱�̻Ҥ��֤���
+        /// 引数で与えられたインデックスに対応する識別子を返す。
         string         getName(index_type index) const;
 
-        /// ������Ϳ����줿���̻Ҥ��б����륤��ǥå������֤���
+        /// 引数で与えられた識別子に対応するインデックスを返す。
         index_type     getIndex(const string& id) const;
 
-        /// ������Ͽ����Ƥ���(�ߤ��˰ۤʤ�)���̻Ҥ��������֤���
+        /// 現在登録されている(互いに異なる)識別子の総数を返す。
         size_type      size(void) const { return identifiers_.size() ;}
     };
 
 
     /** @defgroup Singleton
-     *  Identifiers���饹�Υ��֥������Ȥ˴ؤ���Singleton�ǥ�����ѥ�����Τ����global function.
+     *  Identifiersクラスのオブジェクトに関するSingletonデザインパターンのためのglobal function.
      * @{ */
 
-    /** GeneticElement�μ��̻Ҥ��������Singleton��
-     * �����Һ¤�̾�ΤˤϽ�ʣ��������ʤ���
-     * �Ĥޤ������Τ����ꤷ�ʤ��Ȥ⡢�����Һ¤�̾������Ϳ�����
-     * ���������ΤΤɤΰ��֤ˤ����Τ�������Ǥ��롣
-     * �ޤ������Һ¤������Τ�Ʊ���̾�Τ��դ��뤳�Ȥ�ͤ����ʤ���
-     * �������ä�GeneticElement�����ƣ��Ĥμ��̻Ҥˤ�äƼ��̲�ǽ�Ǥ���Ȥ����ɤ���
-     * ���μ��̻Ҥξ����������Ƥ���Τ�����static���֥������ȤǤ��롣 
+    /** GeneticElementの識別子を管理するSingleton。
+     * 遺伝子座の名称には重複が許されない。
+     * つまり染色体を特定しなくとも、遺伝子座の名前だけ与えれば
+     * 何番染色体のどの位置にあるものかが特定できる。
+     * また遺伝子座と染色体に同一の名称を付けることも考えられない。
+     * したがってGeneticElementは全て１個の識別子によって識別可能であるとして良い。
+     * この識別子の情報を管理しているのがこのstaticオブジェクトである。 
      */
     Identifiers& theElementNames(void);
 
-    /** Organism�μ��̻Ҥ��������Singleton��
+    /** Organismの識別子を管理するSingleton。
      */
     //Identifiers& theOrganismNames(void);
 

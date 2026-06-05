@@ -52,26 +52,26 @@ namespace CIC {
 
 
 
-    // [�����ܺ�]
-    // ParamLocusNames, ParamLocusPos���饹�ν񤭴�����Ԥ���ͣ��δؿ���
-    // �����Υ��饹�Υ��֥������Ȥϡ�ChromosomeFactory���֥������Ȥȡ�����ˤ�äƺ����
-    // Chromosome���֥������Ȥ��顢���ޡ��ȥݥ��󥿤ˤ�äƻؤ��졢reference count�ˤ�ä�
-    // ����������Ԥ��뤬���񤭴����������Τϡ�ChromosomeFactory���֥������Ȥ����Ǥ��롣
+    // [実装詳細]
+    // ParamLocusNames, ParamLocusPosクラスの書き換えを行う、唯一の関数。
+    // これらのクラスのオブジェクトは、ChromosomeFactoryオブジェクトと、それによって作られる
+    // Chromosomeオブジェクトから、スマートポインタによって指され、reference countによって
+    // メモリ管理が行われるが、書き換えが出来るのは、ChromosomeFactoryオブジェクトだけである。
     void
     ChromosomeFactory::
     addLocus(GeneticElementFactory* pGEF, const string& id, double pos)
     {
  
-        // ����ȥ��ᥢ����ΰ��֤ξ����spLocusPos_�˥��åȤ��롣
-        // ���κݡ�����˥����Ȥ����Ȥ�����������β����ܤ����ǤȤʤ뤫�����ѿ�index���֤���
-        // C����������˽������ǽ�����Ǥ�0�֤ȿ����롣
+        // セントロメアからの位置の情報をspLocusPos_にセットする。
+        // この際、昇順にソートしたときに染色体中の何番目の要素となるか、を変数indexに返す。
+        // C言語の伝統に従い、最初の要素は0番と数える。
         index_type index = _addLocusPos(pos);
 
-        //spLocusName_�ϰ����Һ¤μ��̻ҤΥꥹ�Ȥ�ؤ��Ƥ��롣
-        //�����ǰ����Һ¤μ��̻Ҥ�index���ܤ����ǤȤ��ƥ��åȤ��롣
+        //spLocusName_は遺伝子座の識別子のリストを指している。
+        //ここで遺伝子座の識別子をindex番目の要素としてセットする。
         _addLocusName(id, index);
     
-        // factories_�ǡ������Ф�index���ܤ˥ݥ����ѿ�pGEF��shallow copy���롣
+        // factories_データメンバのindex番目にポインタ変数pGEFをshallow copyする。
         vector<GeneticElementFactory*>::iterator itr = factories_.begin();
         factories_.insert(itr+index, pGEF); // shallow copy.
     }
@@ -114,7 +114,7 @@ namespace CIC {
 
 
     /*
-      �����Һ¤ΰ��֤˴ؤ���٥��ȥ�locusPos_���Ѥ��ơ��ȴ����٥��ȥ��������롣
+      遺伝子座の位置に関するベクトルlocusPos_を用いて、組換えベクトルを作成する。
  
     */
     vector<int> 
@@ -178,7 +178,7 @@ namespace CIC {
     ChromosomeFactory::
     _addLocusName(const string& id, index_type locIndex)
     {
-        index_type geneIndex = theElementNames().addName(id); // theElementNames��˱�����id�Υ���ǥå���
+        index_type geneIndex = theElementNames().addName(id); // theElementNames内に於けるidのインデックス
 
         vector<index_type>::iterator itr = locusOrder_.begin();
         locusOrder_.insert(itr+locIndex, geneIndex);

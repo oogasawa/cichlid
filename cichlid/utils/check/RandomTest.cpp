@@ -4,23 +4,23 @@
 #include "RandomTest.hpp"
 
 
-/* �����˴ؤ��붭�����ƥ��� */
+/* 引数に関する境界条件テスト */
 void
 RandomTest::
 testChoose0(void)
 {
   vector<unsigned int> choosed;
 
-  /*�����礫������*/
+  /*空集合からの抽出*/
   choosed = UTILS::choose(0, 0);
   CPPUNIT_ASSERT(choosed.size() == 0);
 
-  /* 0�Ĥ����Ǥ���� */
+  /* 0個の要素の抽出 */
   choosed = UTILS::choose(1, 0);
   CPPUNIT_ASSERT(choosed.size() == 0);
 }
 
-// /* �������줿����ץ�����٤�ƥ��� */
+// /* 取りだされたサンプルの頻度をテスト */
 // void
 // RandomTest::
 // testChoose_F()
@@ -202,7 +202,7 @@ testRandN2(void)
 
 
 
-//    /* 1�Ĥ����Ǥ���ʤ��콸�Ĥ���1�Ĥ�ɸ�ܤ���������Ф��롣 */
+//    /* 1個の要素からなる母集団から1個の標本を非復元抽出する。 */
 //  void
 //  RandomTest::
 //  testNRSampling1(void)
@@ -212,7 +212,7 @@ testRandN2(void)
 //      CPPUNIT_ASSERT(res[0] == 0);
 //  }
 
-//  /* 100�Ĥ����Ǥ���ʤ��콸�Ĥ���ɸ�ܤ�2����������Ф��롣 */
+//  /* 100個の要素からなる母集団から標本を2個非復元抽出する。 */
 //  void
 //  RandomTest::
 //  testNRSampling2(void)

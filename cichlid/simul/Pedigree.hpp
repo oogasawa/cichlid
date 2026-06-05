@@ -36,13 +36,13 @@ namespace CIC {
     class PedigreeFactory;
 
 
-    /** ²È·Ï¿Ş¤òÉ½¤¹¥¯¥é¥¹¡£
+    /** å®¶ç³»å›³ã‚’è¡¨ã™ã‚¯ãƒ©ã‚¹ã€‚
      * 
      */
     class Pedigree {
 
         string                    Name_;
-        map<string, Organism*>    members_; // ²È·Ï¥á¥ó¥Ğ¤ÎName¤È¥Ç¡¼¥¿¤ÎÁÈ¤òÊİ»ı¤¹¤ë¡£
+        map<string, Organism*>    members_; // å®¶ç³»ãƒ¡ãƒ³ãƒã®Nameã¨ãƒ‡ãƒ¼ã‚¿ã®çµ„ã‚’ä¿æŒã™ã‚‹ã€‚
         const PedigreeFactory*    pFactory_;
 
         vector<Phenotype*>   phenotypes_;
@@ -72,8 +72,8 @@ namespace CIC {
            set, get and add methods.
          *******************************/  
 
-        /// ¤³¤Î¥á¥ó¥Ğ´Ø¿ô¤ÏPedigreeFactory¥¯¥é¥¹¤«¤é¤Î¤ß¸Æ¤Ğ¤ì¤ë¤³¤È¤¬ÁÛÄê¤µ¤ì¤Æ¤¤¤ë¡£
-        /// pOrg¤Ïshallow copy¤µ¤ì¤ë¡£
+        /// ã“ã®ãƒ¡ãƒ³ãƒé–¢æ•°ã¯PedigreeFactoryã‚¯ãƒ©ã‚¹ã‹ã‚‰ã®ã¿å‘¼ã°ã‚Œã‚‹ã“ã¨ãŒæƒ³å®šã•ã‚Œã¦ã„ã‚‹ã€‚
+        /// pOrgã¯shallow copyã•ã‚Œã‚‹ã€‚
         void                  addMember(Organism* pOrg); 
 
         Organism*             getMember(const string& name) const;

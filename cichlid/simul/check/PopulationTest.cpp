@@ -6,7 +6,7 @@
 using namespace CIC;
 
 
-/* 2¤Ä¤Î¥Ç¡¼¥à¤Î´Ö¤Îmigration¤ò¥Æ¥¹¥È¤¹¤ë */
+/* 2ã¤ã®ãƒ‡ãƒ¼ãƒ ã®é–“ã®migrationã‚’ãƒ†ã‚¹ãƒˆã™ã‚‹ */
 
 void
 PopulationTest::

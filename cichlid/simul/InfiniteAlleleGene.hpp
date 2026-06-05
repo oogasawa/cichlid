@@ -33,12 +33,12 @@ namespace CIC {
     using namespace std;
     using namespace UTILS;
 
-    /** InfiniteAlleleGene��allele index��������뤿��Υ��饹��
-     * InfiniteAlleleGene�������Ѱۤ������ä��ݡ����������줿allele�ˤ�
-     * ɬ�����ޤǻȤ��Ƥ��ʤ�index�������Ƥʤ���Фʤ�ʤ���
-     * ���Υ��饹�ϡ�������(InfiniteAlleleGene���֥�������)��ˡ�
-     * ���ޤǻȤ�줿allele index�κ����ͤ򵭲����Ƥ��롣
-     * �����ơ�getNewIndex()�᥽�åɤˤ�ꡢ������index���֤���
+    /** InfiniteAlleleGeneのallele indexを管理するためのクラス。
+     * InfiniteAlleleGeneで突然変異が起こった際、新しく作られたalleleには
+     * 必ず今まで使われていないindexを割り当てなければならない。
+     * このクラスは、遺伝子(InfiniteAlleleGeneオブジェクト)毎に、
+     * 今まで使われたallele indexの最大値を記憶している。
+     * そして、getNewIndex()メソッドにより、新しいindexを返す。
      */
     class InfiniteAlleleIndexes {
         map<index_type, index_type>  alleleIndexes_;
@@ -47,16 +47,16 @@ namespace CIC {
         typedef unsigned int allele_type;
 
         /** Returns a new allele index.
-         *  ����gIdx�ǻ��ꤵ���InfiniteAlleleGene���֥������Ȥ��Ф���
-         *  ����ޤǤ˻Ȥ��Ƥ��ʤ�������allele index�����������֤���
+         *  引数gIdxで指定されるInfiniteAlleleGeneオブジェクトに対して
+         *  これまでに使われていない新しいallele indexを生成して返す。
          *  
-         *  @param gIdx InfiniteAlleleGene���֥������Ȥ����ꤹ��gene Index.
+         *  @param gIdx InfiniteAlleleGeneオブジェクトを特定するgene Index.
          *
          *  @pre 
-         *   @li ����gIdx��InfiniteAlleleGene���֥������Ȥ�ɽ����ΤǤʤ���Фʤ�ʤ���
-         *       ¾�Υ��֥������Ȥ�ؤ��Ƥ����ꡢ����ɽ���ʤ���ΤǤ��äƤϤʤ�ʤ���
-         *   @li InfiniteAlleleIndexes��Singleton�Ȥ��ƻȤ��Ƥ��뤳�ȡ�
-         *       ���Υ��饹�Υ��֥������Ȥ�ʣ�����äƤϤʤ�ʤ���
+         *   @li 引数gIdxはInfiniteAlleleGeneオブジェクトを表すものでなければならない。
+         *       他のオブジェクトを指していたり、何も表さないものであってはならない。
+         *   @li InfiniteAlleleIndexesはSingletonとして使われていること。
+         *       このクラスのオブジェクトが複数あってはならない。
          *
          */
         index_type getNewIndex(index_type gIdx)  {
@@ -64,22 +64,22 @@ namespace CIC {
             return alleleIndexes_[gIdx];
         }
 
-        /** InfiniteAlleleGene���֥������Ȥ���Ͽ���롣
-         *  @param gIdx InfiniteAlleleGene���֥������Ȥ����ꤹ��gene Index.
-         *  @param aIdx allele index�ν���͡��ʸ����������allele index�Ϥ����ͤ����礭���ͤȤʤ롣
+        /** InfiniteAlleleGeneオブジェクトを登録する。
+         *  @param gIdx InfiniteAlleleGeneオブジェクトを特定するgene Index.
+         *  @param aIdx allele indexの初期値。以後生成されるallele indexはこの値よりも大きい値となる。
          *  @pre
-         *   @li ����gIdx��InfiniteAlleleGene���֥������Ȥ�ɽ����ΤǤʤ���Фʤ�ʤ���
-         *       ¾�Υ��֥������Ȥ�ؤ��Ƥ����ꡢ����ɽ���ʤ���ΤǤ��äƤϤʤ�ʤ���
+         *   @li 引数gIdxはInfiniteAlleleGeneオブジェクトを表すものでなければならない。
+         *       他のオブジェクトを指していたり、何も表さないものであってはならない。
          */
         void       addGene(index_type gIdx, index_type aIdx=0) {
             alleleIndexes_[gIdx] = aIdx;
         }
 
-        /** InfiniteAlleleGene���֥������Ȥ���Ͽ�������롣
-         *  @param gIdx InfiniteAlleleGene���֥������Ȥ����ꤹ��gene Index.
+        /** InfiniteAlleleGeneオブジェクトの登録を解除する。
+         *  @param gIdx InfiniteAlleleGeneオブジェクトを特定するgene Index.
          *  @pre
-         *   @li ����gIdx��InfiniteAlleleGene���֥������Ȥ�ɽ����ΤǤʤ���Фʤ�ʤ���
-         *       ¾�Υ��֥������Ȥ�ؤ��Ƥ����ꡢ����ɽ���ʤ���ΤǤ��äƤϤʤ�ʤ���
+         *   @li 引数gIdxはInfiniteAlleleGeneオブジェクトを表すものでなければならない。
+         *       他のオブジェクトを指していたり、何も表さないものであってはならない。
          */
         void       removeGene(index_type gIdx) {
             alleleIndexes_.erase(gIdx);
@@ -87,13 +87,13 @@ namespace CIC {
         
     };
 
-    /// InfiniteAlleleIndexes���饹��Singleton��
+    /// InfiniteAlleleIndexesクラスのSingleton。
     InfiniteAlleleIndexes& theInfiniteAlleleIndexes(void);
 
 
     /**
-     * �����Ѱۤˤ�꤫�ʤ餺��������Ω�����Ҥ������Ȳ��ꤷ���������Һ¥��饹��
-     * �����Ѱ�Ψ�Ϥɤ���Ω�����ҤˤĤ��Ƥ�Ʊ���Ǥ���Ȥ��롣(��Ω��������������Ѱ�Ψ���ۤʤ뤳�ȤϤʤ��Ȥ��롣)
+     * 突然変異によりかならず新しい対立遺伝子が出来ると仮定した、遺伝子座クラス。
+     * 突然変異率はどの対立遺伝子についても同じであるとする。(対立遺伝子毎に突然変異率が異なることはないとする。)
      */
     class InfiniteAlleleGene : public Gene {    
         index_type                    geneIndex_;

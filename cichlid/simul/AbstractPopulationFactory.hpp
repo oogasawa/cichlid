@@ -34,8 +34,8 @@ namespace CIC {
     class OrganismFactory;
     class Organism;
 
-    /** Ǥ�ո��۽���(class Deme)�������Ǥ�ո��۽��Ĥγ��ع�¤����ʤ뽸��(class Population)
-     *  �˴ؤ���factory���饹��
+    /** 任意交配集団(class Deme)、および任意交配集団の階層構造からなる集団(class Population)
+     *  に関するfactoryクラス。
      */
     class AbstractPopulationFactory {
 

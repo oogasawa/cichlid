@@ -35,7 +35,7 @@ namespace CIC {
 
     class OrganismFactory;
 
-    /** Ǥ�ո��۽��Ĥ�����Ū�˽��ޤäƽ��褿���Ĥ�ɽ�����饹��
+    /** 任意交配集団が階層的に集まって出来た集団を表すクラス。
      * 
      */
     class Population : public AbstractPopulation {

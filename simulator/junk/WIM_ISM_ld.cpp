@@ -127,7 +127,7 @@ analyze_args(int argc, char **argv)
 
 
 
-/* Á´¤Æ¤Îsite¤ÎÅÙ¿ô¤òµá¤á¤ë */
+/* å…¨ã¦ã®siteã®åº¦æ•°ã‚’æ±‚ã‚ã‚‹ */
 map<double, unsigned int>
 count_frequency(AbstractPopulation* pPop)
 {
@@ -157,20 +157,20 @@ count_frequency(AbstractPopulation* pPop)
     return sites;
 }
 
-/** Á´½¸ÃÄ¤Ë¤Ä¤¤¤Æfix¤·¤Æ¤·¤Ş¤Ã¤¿site¤Î¥Ç¡¼¥¿¤ò¾Ã¤¹¡£
+/** å…¨é›†å›£ã«ã¤ã„ã¦fixã—ã¦ã—ã¾ã£ãŸsiteã®ãƒ‡ãƒ¼ã‚¿ã‚’æ¶ˆã™ã€‚
  * @pre 
- *  @li pPop¤Ï¡¢1¤Ä¤ÎPopulation¤Ë0¸Ä°Ê¾å¤ÎDeme¤¬Ä¾ÀÜÂ°¤·¤Æ¤¤¤Æ¡¢
- *      ¤½¤ì°Ê³°¤Î½¸ÃÄ¤¬Â°¤·¤Æ¤¤¤Ê¤¤·Á¤Î½¸ÃÄ¤Ç¤¢¤ë¤³¤È¡£
- *  @li ³Æ¸ÄÂÎ¤Ï2ÇÜÂÎ¤Ç¤¢¤ë¤³¤È¡£
+ *  @li pPopã¯ã€1ã¤ã®Populationã«0å€‹ä»¥ä¸Šã®DemeãŒç›´æ¥å±ã—ã¦ã„ã¦ã€
+ *      ãã‚Œä»¥å¤–ã®é›†å›£ãŒå±ã—ã¦ã„ãªã„å½¢ã®é›†å›£ã§ã‚ã‚‹ã“ã¨ã€‚
+ *  @li å„å€‹ä½“ã¯2å€ä½“ã§ã‚ã‚‹ã“ã¨ã€‚
  *     
  */
 void
 remove_fixed_sites(AbstractPopulation* pPop)
 {
-    /* Á´¤Æ¤Îsite¤ÎÅÙ¿ô¤òµá¤á¤ë */
+    /* å…¨ã¦ã®siteã®åº¦æ•°ã‚’æ±‚ã‚ã‚‹ */
     map<double, unsigned int> sites = count_frequency(pPop);
 
-    /* ¸ÇÄê¤·¤¿¥µ¥¤¥È¤Î°ìÍ÷¤òºî¤ë */
+    /* å›ºå®šã—ãŸã‚µã‚¤ãƒˆã®ä¸€è¦§ã‚’ä½œã‚‹ */
     set<double> fixed;
     map<double, unsigned int>::const_iterator itr;
     for (itr = sites.begin(); itr != sites.end(); itr++ ) {
@@ -178,7 +178,7 @@ remove_fixed_sites(AbstractPopulation* pPop)
             fixed.insert(itr->first);
     }
 
-    /* Á´¤Æ¤Î¸ÄÂÎ¤«¤é¸ÇÄê¤·¤¿¥µ¥¤¥È¤ò¼è¤ê½ü¤¯ */
+    /* å…¨ã¦ã®å€‹ä½“ã‹ã‚‰å›ºå®šã—ãŸã‚µã‚¤ãƒˆã‚’å–ã‚Šé™¤ã */
     Deme*           pDeme = 0;
     GeneticElement* pGE1  = 0;
     GeneticElement* pGE2  = 0;
@@ -189,14 +189,14 @@ remove_fixed_sites(AbstractPopulation* pPop)
     for (CIC::size_type i=0; i<pPop->nSubPopulations(); i++) {
         pDeme = dynamic_cast<Deme*>( pPop->getSubPopulation(i) );
         for (CIC::size_type j=0; j<pDeme->size(); j++) {   
-            // Á´¤Æ¤Îsub population¤ÎÁ´¤Æ¤Î¥á¥ó¥Ğ¤Ë¤Ä¤¤¤Æ°Ê²¼¤ò¤¯¤êÊÖ¤¹¡£
+            // å…¨ã¦ã®sub populationã®å…¨ã¦ã®ãƒ¡ãƒ³ãƒã«ã¤ã„ã¦ä»¥ä¸‹ã‚’ãã‚Šè¿”ã™ã€‚
 
             pGE1 = pDeme->getMember(j)->getGeneticElement(0, 0);
             pGE2 = pDeme->getMember(j)->getGeneticElement(1, 0);
             s1 = dynamic_cast<InfiniteSiteChrom*>(pGE1)->getSites();
             s2 = dynamic_cast<InfiniteSiteChrom*>(pGE2)->getSites();
             
-            // ¸ÇÄê¤·¤¿¥µ¥¤¥È¤Î¾Ãµî
+            // å›ºå®šã—ãŸã‚µã‚¤ãƒˆã®æ¶ˆå»
             for (s_itr = fixed.begin(); s_itr != fixed.end(); s_itr++) {
                 s1.erase(*s_itr);
                 s2.erase(*s_itr);
@@ -244,7 +244,7 @@ calc_r2(AbstractPopulation* pa, double s1, double s2)
     GeneticElement*           pElem=0;
     InfiniteSiteChrom*        pISC=0;
 
-    // ¥Ï¥×¥í¥¿¥¤¥×¤ÎÅÙ¿ô¤ò½¸·×¤¹¤ë¡£
+    // ãƒãƒ—ãƒ­ã‚¿ã‚¤ãƒ—ã®åº¦æ•°ã‚’é›†è¨ˆã™ã‚‹ã€‚
     for (size_type i=0; i<pDeme->size(); i++) {
         pElem  = pDeme->getMember(i)->getGeneticElement(0, 0); // shallow copy.        
         pISC = dynamic_cast<InfiniteSiteChrom*>(pElem);

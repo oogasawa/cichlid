@@ -37,7 +37,7 @@ namespace CIC {
 
 
     /**
-     * ��ʪ�����͡��ʼ�θ��Τ�ɽ�����뤿��Υץ��������饹��
+     * 生物界の様々な種の個体を表現するためのプロキシクラス。
      */
     class Organism {
 
@@ -51,20 +51,20 @@ namespace CIC {
 
         virtual void         clear(void) = 0;
 
-        /// Organism���֥������Ȥ�Ǽ�������ΰ�򿷤��˳��ݤ��������ؤΥݥ��󥿤��֤���
+        /// Organismオブジェクトを納めるメモリ領域を新たに確保し、そこへのポインタを返す。
         virtual Organism*  copy(void) const = 0;
 
-        /// ��ʬ���Ȥ������Ѱۤ�Ƴ�����롣
+        /// 自分自身に突然変異を導入する。
         virtual void         mutate(void) = 0;
 
-        // ����Υ��ԡ��θ塢���ԡ����줿���֥������Ȥ������Ѱۤ�Ƴ�����������ؤΥݥ��󥿤��֤���
+        // メモリのコピーの後、コピーされたオブジェクトに突然変異を導入し、そこへのポインタを返す。
         virtual Organism*  replicate(void) const {
             Organism* pInd = this->copy();
             pInd->mutate();
             return pInd;
         }
 
-        // ����ʬ����mutate�ϼ�ưŪ�ˤϸƤӽФ���ʤ�������ͤϿ��������֥������ȤؤΥݥ��󥿡�
+        // 減数分裂。mutateは自動的には呼び出されない。戻り値は新しいオブジェクトへのポインタ。
         virtual Organism*   meiosis(void) const = 0;
 
 

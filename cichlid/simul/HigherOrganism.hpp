@@ -38,7 +38,7 @@ namespace CIC {
     using namespace UTILS;
 
     /**
-     * ¹âÅùÀ¸Êª¤Î¸ÄÂÎ¤òÉ½¸½
+     * é«˜ç­‰ç”Ÿç‰©ã®å€‹ä½“ã‚’è¡¨ç¾
      */
     class HigherOrganism : public Organism {
 
@@ -46,8 +46,8 @@ namespace CIC {
 
     protected:
         string                     orgName_;
-        vector<SimpleOrganism*>    elements_; // Ê£¿ô¤ÎÏ¢º¿·²¤Ë´Ø¤¹¤ë¥Ç¡¼¥¿¤ò»ı¤Ä¡£
-                                              // SimpleOrganism¤Ï1¸Ä¤ÎÏ¢º¿·²¤Î¤ß¤ò»ı¤Ä¡£
+        vector<SimpleOrganism*>    elements_; // è¤‡æ•°ã®é€£é–ç¾¤ã«é–¢ã™ã‚‹ãƒ‡ãƒ¼ã‚¿ã‚’æŒã¤ã€‚
+                                              // SimpleOrganismã¯1å€‹ã®é€£é–ç¾¤ã®ã¿ã‚’æŒã¤ã€‚
 
     public:
         HigherOrganism(const string& name) : orgName_(name) {}
@@ -70,19 +70,19 @@ namespace CIC {
 
         virtual void         clear(void);
 
-        /// HigherOrganism¥ª¥Ö¥¸¥§¥¯¥È¤òÇ¼¤á¤ë¥á¥â¥êÎÎ°è¤ò¿·¤¿¤Ë³ÎÊİ¤·¡¢¤½¤³¤Ø¤Î¥İ¥¤¥ó¥¿¤òÊÖ¤¹¡£
+        /// HigherOrganismã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ç´ã‚ã‚‹ãƒ¡ãƒ¢ãƒªé ˜åŸŸã‚’æ–°ãŸã«ç¢ºä¿ã—ã€ãã“ã¸ã®ãƒã‚¤ãƒ³ã‚¿ã‚’è¿”ã™ã€‚
         virtual Organism*  copy(void) const;
 
         HigherOrganism&    operator=(const HigherOrganism& rhs);
 
 
-        /// ¼«Ê¬¼«¿È¤ËÆÍÁ³ÊÑ°Û¤òÆ³Æş¤¹¤ë¡£
+        /// è‡ªåˆ†è‡ªèº«ã«çªç„¶å¤‰ç•°ã‚’å°å…¥ã™ã‚‹ã€‚
         virtual void         mutate(void);
 
-        // ¥á¥â¥ê¤Î¥³¥Ô¡¼¤Î¸å¡¢¥³¥Ô¡¼¤µ¤ì¤¿¥ª¥Ö¥¸¥§¥¯¥È¤ËÆÍÁ³ÊÑ°Û¤òÆ³Æş¤·¡¢¤½¤³¤Ø¤Î¥İ¥¤¥ó¥¿¤òÊÖ¤¹¡£
+        // ãƒ¡ãƒ¢ãƒªã®ã‚³ãƒ”ãƒ¼ã®å¾Œã€ã‚³ãƒ”ãƒ¼ã•ã‚ŒãŸã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã«çªç„¶å¤‰ç•°ã‚’å°å…¥ã—ã€ãã“ã¸ã®ãƒã‚¤ãƒ³ã‚¿ã‚’è¿”ã™ã€‚
         //        virtual Organism*  replicate(void) const;
 
-        // ¸º¿ôÊ¬Îö¡£mutate¤Ï¼«Æ°Åª¤Ë¤Ï¸Æ¤Ó½Ğ¤µ¤ì¤Ê¤¤¡£Ìá¤êÃÍ¤Ï¿·¤·¤¤¥ª¥Ö¥¸¥§¥¯¥È¤Ø¤Î¥İ¥¤¥ó¥¿¡£
+        // æ¸›æ•°åˆ†è£‚ã€‚mutateã¯è‡ªå‹•çš„ã«ã¯å‘¼ã³å‡ºã•ã‚Œãªã„ã€‚æˆ»ã‚Šå€¤ã¯æ–°ã—ã„ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¸ã®ãƒã‚¤ãƒ³ã‚¿ã€‚
         virtual Organism*   meiosis(void) const;
 
         void addGeneticElement(index_type org, index_type lg, GeneticElement* pGE);

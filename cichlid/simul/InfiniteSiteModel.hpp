@@ -39,8 +39,8 @@ namespace CIC {
     using namespace UTILS;
 
     /** 
-     * Infinite Site Model�˽���1�ܤ������Τ�ɽ�����饹��
-     * ��locus��bi-allelic�Ǥ���Ȳ��ꤵ��롣
+     * Infinite Site Modelに従う1本の染色体を表すクラス。
+     * 各locusはbi-allelicであると仮定される。
      * 
      */
     class InfiniteSiteModel : public GeneticElement {
@@ -53,9 +53,9 @@ namespace CIC {
 
         virtual GeneticElement*  copy(void) const = 0;
 
-    /** �����ΤΤ����ΰ�ǵ����������Ѱۤο���Poissonʬ�ۤ˽�����ΤȤ��롣
-        Poissonʬ�ۤ����夢���ꡢ�����Τ�����������Ѱ۲����Ϳ���롣
-        Ϳ����줿����������Ѱۤ������Τ˰��ͤ�ʬ�ۤ����롣
+    /** 染色体のある領域で起こる突然変異の数はPoisson分布に従うものとする。
+        Poisson分布は世代あたり、染色体あたりの突然変異回数を与える。
+        与えられた回数の突然変異を染色体に一様に分布させる。
     */
         virtual void             mutate(void) = 0;
 
@@ -66,26 +66,26 @@ namespace CIC {
         virtual string           getName(void) const=0;
         virtual index_type       getIndex(void) const=0;
 
-        /** ����ʬ��������������ѰۤθĿ���ʿ���ͤ��֤��� */
+        /** 減数分裂あたりの突然変異の個数の平均値を返す。 */
         virtual double           getLambda(void) const =0;
 
-        /** �����Ȥΰ��֤�ɽ����ɸ���ϰϤβ��¤��֤� */
+        /** サイトの位置を表す座標の範囲の下限を返す */
         virtual double           getRangeFrom(void) const =0;
 
-        /** �����Ȥΰ��֤�ɽ����ɸ���ϰϤξ�¤��֤� */
+        /** サイトの位置を表す座標の範囲の上限を返す */
         virtual double           getRangeTo(void) const =0;
 
-        /** �����Ȥ�¸�ߤ������ɸ���ϰϤ�Ĺ�����֤� */
+        /** サイトが存在し得る座標の範囲の長さを返す */
         virtual double           getLength(void) const 
         { 
             return fabs(getRangeFrom() - getRangeTo()); 
         }
 
 
-        /** ���֥������Ȥ����äƤ��륵���Ȥ������֤� */
+        /** オブジェクトが持っているサイトを全て返す */
         virtual set<double> getSites(void) const=0;
 
-        /** ���֥������Ȥ����äƤ��롢f����t���ϰϤˤ��륵���Ȥ������֤� */
+        /** オブジェクトが持っている、fからtの範囲にあるサイトを全て返す */
         virtual set<double> getSites(double f, double t) const=0;
 
 
@@ -93,24 +93,24 @@ namespace CIC {
 
         virtual size_type nSites(void) const = 0;
 
-        /** ���֥������Ȥ����äƤ��륵���Ȥ򡢰���sites�Ǥ�������줿��Τˤ��롣 
-            ���֥������Ȥ�����ޤǻ��äƤ��������Ȥ��˴�����롣*/
+        /** オブジェクトが持っているサイトを、引数sitesであたえられたものにする。 
+            オブジェクトがこれまで持っていたサイトは破棄される。*/
         virtual void        setSites(const set<double>& sites) = 0;
 
-        /** ���֥������Ȥˡ�����site�ǻ��ꤵ�줿�����Ȥ򿷤��˲ä��� */
+        /** オブジェクトに、引数siteで指定されたサイトを新たに加える */
         virtual void        addSites(const set<double>& sites) =0;
 
-        /** ���������Τ������ǻ��ꤵ�줿�����Ȥ���äƤ��뤫
-            (���ꤵ�줿�����Ȥ��Ѱۤ��Ƥ��뤫�ɤ���)��ӥåȥ٥��ȥ�η��Ǥ�������
+        /** この染色体が引数で指定されたサイトを持っているか
+            (指定されたサイトが変異しているかどうか)をビットベクトルの形でかえす。
          */
         virtual unsigned int hasSites(const vector<double>& sites) const;
         
-        /** ���������Τ������ǻ��ꤵ�줿�����Ȥ���äƤ��뤫
-            (���ꤵ�줿�����Ȥ��Ѱۤ��Ƥ��뤫�ɤ���)��ӥåȥ٥��ȥ�η��Ǥ�������
+        /** この染色体が引数で指定されたサイトを持っているか
+            (指定されたサイトが変異しているかどうか)をビットベクトルの形でかえす。
          */
         virtual unsigned int hasSites(double s1, double s2) const;
 
-        /** ���������Τ�s�ʤ륵���Ȥ���äƤ��뤫�ɤ������֤���*/
+        /** この染色体がsなるサイトを持っているかどうかを返す。*/
         virtual bool hasSite(double s) const = 0;
 
 

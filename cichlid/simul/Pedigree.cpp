@@ -59,7 +59,7 @@ namespace CIC {
     clear(void)
     {
         Name_ = "";
-        pFactory_ = 0; // factory�˴ؤ��Ƥϥ���β���ϹԤ�ʤ���
+        pFactory_ = 0; // factoryに関してはメモリの回収は行わない。
 
         map<string, Organism*>::iterator itr;
         for (itr = members_.begin(); itr != members_.end(); itr++)
@@ -116,7 +116,7 @@ namespace CIC {
     
 
     /**
-     * pOrg��shallow copy����롣
+     * pOrgはshallow copyされる。
      */
     void
     Pedigree::
@@ -146,9 +146,9 @@ namespace CIC {
     }
 
 
-    /** name��ɽ�����Name����Ĳȷϥ��Фμ��Τ��֤���
-     *  name����ʸ���󡢤ޤ��ϲȷ����name��ɽ�������Ф�¸�ߤ��ʤ����ˤ�
-     *  �̥�ݥ��󥿤��֤���롣
+    /** nameで表されるNameを持つ家系メンバの実体を返す。
+     *  nameが空文字列、または家系中にnameで表されるメンバが存在しない場合には
+     *  ヌルポインタが返される。
      */
     Organism*
     Pedigree::

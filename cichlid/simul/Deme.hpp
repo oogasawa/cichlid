@@ -35,7 +35,7 @@ namespace CIC {
 
     class OrganismFactory;
 
-    /** Ç¤°Õ¸òÇÛ½¸ÃÄ¤òÉ½¤¹¥¯¥é¥¹¡£
+    /** ä»»æ„äº¤é…é›†å›£ã‚’è¡¨ã™ã‚¯ãƒ©ã‚¹ã€‚
      * 
      */
     class Deme : public AbstractPopulation {

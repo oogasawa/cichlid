@@ -47,7 +47,7 @@ namespace CIC {
 
 
     /**
-     * Ï¢º¿·²¤ò1¤Ä¤·¤«»ý¤¿¤Ê¤¤¤è¤¦¤ÊOrganism¤Î¥¯¥é¥¹¡£
+     * é€£éŽ–ç¾¤ã‚’1ã¤ã—ã‹æŒãŸãªã„ã‚ˆã†ãªOrganismã®ã‚¯ãƒ©ã‚¹ã€‚
      */
     class SimpleOrganism : public Organism {
 
@@ -96,8 +96,8 @@ namespace CIC {
 //         }
 
 
-        // /¸º¿ôÊ¬Îö¡£¸òºµ¤¬¤ª¤³¤ë¡£ÆÍÁ³ÊÑ°Û¤Ï¤ª¤³¤é¤Ê¤¤¡£
-        ///Ìá¤êÃÍ¤Ï¿·¤·¤¤¥ª¥Ö¥¸¥§¥¯¥È¤Ø¤Î¥Ý¥¤¥ó¥¿¡£
+        // /æ¸›æ•°åˆ†è£‚ã€‚äº¤å‰ãŒãŠã“ã‚‹ã€‚çªç„¶å¤‰ç•°ã¯ãŠã“ã‚‰ãªã„ã€‚
+        ///æˆ»ã‚Šå€¤ã¯æ–°ã—ã„ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¸ã®ãƒã‚¤ãƒ³ã‚¿ã€‚
         virtual Organism*   meiosis(void) const;
 
 //         virtual string       asXML(unsigned int indent=0) const;
@@ -106,23 +106,23 @@ namespace CIC {
 //                                    unsigned int indent=0) const;
 
 
-        /// ³ËÁê¤ÎÃÍ¤òÊÖ¤¹¡£
+        /// æ ¸ç›¸ã®å€¤ã‚’è¿”ã™ã€‚
         virtual size_type     getNuclearPhase(void)  const { return nucleus_.size(); }
 
-        /// Ï¢º¿·²¤Î¿ô¤òÊÖ¤¹¡£
+        /// é€£éŽ–ç¾¤ã®æ•°ã‚’è¿”ã™ã€‚
         virtual size_type     nLinkageGroups(void)   const;
 
-        /// ¸ÄÂÎ¤Î¼±ÊÌ»Ò¤òÊÖ¤¹¡£
+        /// å€‹ä½“ã®è­˜åˆ¥å­ã‚’è¿”ã™ã€‚
         virtual string        getName(void) const { return orgName_;}
 
         virtual void          setName(const string& name) { orgName_ = name; }
 
 
-        /** »ØÄê¤µ¤ì¤¿GeneticElement¤Ø¤Î¥Ý¥¤¥ó¥¿¤òÊÖ¤¹¡£
-         *  @param chromatid  À÷¿§Ê¬ÂÎ¤ÎÈÖ¹æ¡£0¤«¤é»Ï¤Þ¤ëÄÌ¤·ÈÖ¹æ¤ÇÉ½¤µ¤ì¤ë¡£
-         *  @param lgIdx      GeneticElement¥ª¥Ö¥¸¥§¥¯¥È¤Î¥¤¥ó¥Ç¥Ã¥¯¥¹¡£
-         *  @pre   chromatid, lgIdx¤ÎÃÍ¤Ë°ÕÌ£¤¬¤¢¤ë¤³¤È¡£¸ÄÂÎ¤¬»ý¤Ã¤Æ¤¤¤Ê¤¤À÷¿§Ê¬ÂÎÈÖ¹æ¤ò»ØÄê¤·¤¿¤ê¡¢
-         *                    ¸ÄÂÎ¤¬»ý¤Ã¤Æ¤¤¤Ê¤¤GeneticElement¤Î¥¤¥ó¥Ç¥Ã¥¯¥¹¤ò»ØÄê¤·¤Æ¤Ï¤Ê¤é¤Ê¤¤¡£
+        /** æŒ‡å®šã•ã‚ŒãŸGeneticElementã¸ã®ãƒã‚¤ãƒ³ã‚¿ã‚’è¿”ã™ã€‚
+         *  @param chromatid  æŸ“è‰²åˆ†ä½“ã®ç•ªå·ã€‚0ã‹ã‚‰å§‹ã¾ã‚‹é€šã—ç•ªå·ã§è¡¨ã•ã‚Œã‚‹ã€‚
+         *  @param lgIdx      GeneticElementã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã®ã‚¤ãƒ³ãƒ‡ãƒƒã‚¯ã‚¹ã€‚
+         *  @pre   chromatid, lgIdxã®å€¤ã«æ„å‘³ãŒã‚ã‚‹ã“ã¨ã€‚å€‹ä½“ãŒæŒã£ã¦ã„ãªã„æŸ“è‰²åˆ†ä½“ç•ªå·ã‚’æŒ‡å®šã—ãŸã‚Šã€
+         *                    å€‹ä½“ãŒæŒã£ã¦ã„ãªã„GeneticElementã®ã‚¤ãƒ³ãƒ‡ãƒƒã‚¯ã‚¹ã‚’æŒ‡å®šã—ã¦ã¯ãªã‚‰ãªã„ã€‚
          */
         virtual GeneticElement* getGeneticElement(index_type chromatid) const;
 
@@ -130,8 +130,8 @@ namespace CIC {
         virtual GeneticElement* getGeneticElement(index_type orig, const string& name) const;
 
 
-        /** »ØÄê¤µ¤ì¤¿GeneticElement¤Ø¤Î¥Ý¥¤¥ó¥¿¤òÊÖ¤¹¡£
-         *  SimpleOrganism¥¯¥é¥¹¤Ç¤Ï¡¢lgIdx¤ÎÃÍ¤ÏÌµ»ë¤µ¤ì¤ë¡£
+        /** æŒ‡å®šã•ã‚ŒãŸGeneticElementã¸ã®ãƒã‚¤ãƒ³ã‚¿ã‚’è¿”ã™ã€‚
+         *  SimpleOrganismã‚¯ãƒ©ã‚¹ã§ã¯ã€lgIdxã®å€¤ã¯ç„¡è¦–ã•ã‚Œã‚‹ã€‚
          */        
         virtual GeneticElement* getGeneticElement(index_type chrom, index_type lgIdx) const
         {
@@ -139,16 +139,16 @@ namespace CIC {
         }
 
 
-        /** GeneticElement¤òSimpleOrganism¤Ë²Ã¤¨¤ë¡£
-         *  GeneticElement¥ª¥Ö¥¸¥§¥¯¥È¤Ïshallow copy¤µ¤ì¤ë¡£
+        /** GeneticElementã‚’SimpleOrganismã«åŠ ãˆã‚‹ã€‚
+         *  GeneticElementã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¯shallow copyã•ã‚Œã‚‹ã€‚
          */
         void addGeneticElement(GeneticElement* pGE);
 
         void setGeneticElement(const index_type& org, GeneticElement* pGE);
 
-        /// (ÇÛ¶ö»Ò)¹çÂÎ¡£ÀÜ¹ç¤È¤â¸À¤¦¡£Ìá¤êÃÍ¤Ï¿·¤·¤¤¥ª¥Ö¥¸¥§¥¯¥È¤Ø¤Î¥Ý¥¤¥ó¥¿¡£
-        ///  ¥ª¥Ö¥¸¥§¥¯¥È¤Ïshallow copy¤µ¤ì¤ë¡£
-        ///  Îã: pChild = copulate(pMother->meiosis(), pFather->meiosis());
+        /// (é…å¶å­)åˆä½“ã€‚æŽ¥åˆã¨ã‚‚è¨€ã†ã€‚æˆ»ã‚Šå€¤ã¯æ–°ã—ã„ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¸ã®ãƒã‚¤ãƒ³ã‚¿ã€‚
+        ///  ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¯shallow copyã•ã‚Œã‚‹ã€‚
+        ///  ä¾‹: pChild = copulate(pMother->meiosis(), pFather->meiosis());
         virtual Organism*  copulate(Organism* pOrg, const string& name);
 
     };

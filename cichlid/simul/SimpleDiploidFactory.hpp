@@ -37,7 +37,7 @@ namespace CIC {
     class GeneticElementFactory;
 
     /**
-     * ������ʪ�������θ��Τ���������Factory���饹��
+     * 高等生物の二倍体個体を生成するFactoryクラス。
      */
     class SimpleDiploidFactory : public OrganismFactory {
 
@@ -48,8 +48,8 @@ namespace CIC {
     public:
 
         /** Destructor.
-         *  ���Υ��֥������Ȥ�¿����GeneticElementFactory���֥������ȤؤΥݥ��󥿤���äƤ��뤬��
-         *  �����Υ��֥������ȤΥ��곫���ϹԤ�ʤ���
+         *  このオブジェクトは多数のGeneticElementFactoryオブジェクトへのポインタを持っているが、
+         *  それらのオブジェクトのメモリ開放は行わない。
          */ 
         virtual ~SimpleDiploidFactory(void) {
 #ifndef CICHLID_RELEASE
@@ -58,20 +58,20 @@ namespace CIC {
 #endif
         }
     
-        /// HigherOrganism���֥������Ȥ򿷵��˺��������������줿���֥������ȤؤΥݥ��󥿤��֤��� 
+        /// HigherOrganismオブジェクトを新規に作成し、作成されたオブジェクトへのポインタを返す。 
         virtual Organism* getInstance(const string& id);
 
         /**
-         * GeneticElementFactory�򿷤���Ϣ�����Ȥ����դ�­��.
-         * Factory�ʤΤ�shallow copy�Ǥ��롣
-         * �������äƤ��Υ��֥������Ȥ��ǥ��ȥ饯�Ȥ����ޤ�pGEF��delete���ƤϤʤ�ʤ���
-         * @param pGEF         GeneticElementFactory�ؤΥݥ��󥿡�
-         *                     �ݥ��󥿤λؤ���˥��֥������Ȥ�¸�ߤ��Ƥ��뤳�Ȥ���������롣
-         * @param geName         GeneticElement�μ��̻ҡ�
-         * @param origin       GeneticElementFactory�����ʤ�����ߥ�졼�����ѥ�᡼����
-         *                     ��ƤΤ��(PATERNAL)����ƤΤ��(MATERNAL)����
-         *                     ���뤤��ξ�Զ��̤Τ��(BOTH)������ꤹ�롣
-         *                     �ǥե���Ȥ�BOTH��
+         * GeneticElementFactoryを新たな連鎖群として付け足す.
+         * Factoryなのでshallow copyである。
+         * したがってこのオブジェクトがデストラクトされるまでpGEFをdeleteしてはならない。
+         * @param pGEF         GeneticElementFactoryへのポインタ。
+         *                     ポインタの指し先にオブジェクトが存在していることが要請される。
+         * @param geName         GeneticElementの識別子。
+         * @param origin       GeneticElementFactory、すなわちシミュレーションパラメータが
+         *                     父親のもの(PATERNAL)か母親のもの(MATERNAL)か、
+         *                     あるいは両者共通のもの(BOTH)かを指定する。
+         *                     デフォルトはBOTH。
          */
         void      addGeneticElementFactory(GeneticElementFactory* pGEF, const string& geName, int origin=BOTH);
 

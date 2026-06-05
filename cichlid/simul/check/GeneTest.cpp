@@ -4,8 +4,8 @@
 
 using namespace CIC;
 
-/* StableGene¤Î¥³¥ó¥¹¥È¥é¥¯¥¿¡¿¥Ç¥¹¥È¥é¥¯¥¿¤òÄ¾ÀÜ¸Æ¤Ö¤³¤È¤Ç¡¢
-   £±¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* StableGeneã®ã‚³ãƒ³ã‚¹ãƒˆãƒ©ã‚¯ã‚¿ï¼ãƒ‡ã‚¹ãƒˆãƒ©ã‚¯ã‚¿ã‚’ç›´æ¥å‘¼ã¶ã“ã¨ã§ã€
+   ï¼‘å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 GeneTest::
 test_StableGene_constructor1(void)
@@ -19,8 +19,8 @@ test_StableGene_constructor1(void)
     delete pGene; pGene=0;
 }
 
-/* StableGene¤Î¥³¥ó¥¹¥È¥é¥¯¥¿¡¿¥Ç¥¹¥È¥é¥¯¥¿¤òÄ¾ÀÜ¸Æ¤Ö¤³¤È¤Ç¡¢
-   2¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* StableGeneã®ã‚³ãƒ³ã‚¹ãƒˆãƒ©ã‚¯ã‚¿ï¼ãƒ‡ã‚¹ãƒˆãƒ©ã‚¯ã‚¿ã‚’ç›´æ¥å‘¼ã¶ã“ã¨ã§ã€
+   2å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 GeneTest::
 test_StableGene_constructor2a(void)
@@ -42,8 +42,8 @@ test_StableGene_constructor2a(void)
 }
 
 
-/* StableGene¤Î¥³¥ó¥¹¥È¥é¥¯¥¿¡¿¥Ç¥¹¥È¥é¥¯¥¿¤òÄ¾ÀÜ¸Æ¤Ö¤³¤È¤Ç¡¢
-   Name¤Î°Û¤Ê¤ë2¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* StableGeneã®ã‚³ãƒ³ã‚¹ãƒˆãƒ©ã‚¯ã‚¿ï¼ãƒ‡ã‚¹ãƒˆãƒ©ã‚¯ã‚¿ã‚’ç›´æ¥å‘¼ã¶ã“ã¨ã§ã€
+   Nameã®ç•°ãªã‚‹2å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 GeneTest::
 test_StableGene_constructor2b(void)
@@ -66,8 +66,8 @@ test_StableGene_constructor2b(void)
 
 
 
-/* copy()¥á¥½¥Ã¥É¤Ë¤è¤ê
-   Á´¤¯Æ±¤¸2¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* copy()ãƒ¡ã‚½ãƒƒãƒ‰ã«ã‚ˆã‚Š
+   å…¨ãåŒã˜2å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 GeneTest::
 test_StableGene_copy(void)
@@ -86,8 +86,8 @@ test_StableGene_copy(void)
 }
 
 
-/* StableGeneFactory¤ò»È¤Ã¤Æ
-   £±¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* StableGeneFactoryã‚’ä½¿ã£ã¦
+   ï¼‘å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 GeneTest::
 test_StableGene_factory1(void)
@@ -100,8 +100,8 @@ test_StableGene_factory1(void)
     delete pGene; pGene=0;
 }
 
-/* StableGeneFactory¤Ë¤è¤ê
-   Á´¤¯Æ±¤¸2¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* StableGeneFactoryã«ã‚ˆã‚Š
+   å…¨ãåŒã˜2å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 GeneTest::
 test_StableGene_factory2a(void)
@@ -121,8 +121,8 @@ test_StableGene_factory2a(void)
 }
 
 
-/* StableGeneFactory¤Ë¤è¤ê
-   °Û¤Ê¤ë2¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* StableGeneFactoryã«ã‚ˆã‚Š
+   ç•°ãªã‚‹2å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 GeneTest::
 test_StableGene_factory2b(void)
@@ -149,7 +149,7 @@ test_StableGene_factory2b(void)
 }
 
 
-/* ÂĞÎ©°äÅÁ»ÒÉÑÅÙ¤¬»ØÄê¤µ¤ì¤¿ÄÌ¤ê¤ÎÉÑÅÙ¤ÇÀ¸À®¤µ¤ì¤Æ¤¤¤ë¤«¤Î¥Æ¥¹¥È
+/* å¯¾ç«‹éºä¼å­é »åº¦ãŒæŒ‡å®šã•ã‚ŒãŸé€šã‚Šã®é »åº¦ã§ç”Ÿæˆã•ã‚Œã¦ã„ã‚‹ã‹ã®ãƒ†ã‚¹ãƒˆ
  */
 void
 GeneTest::

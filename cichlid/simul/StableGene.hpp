@@ -35,7 +35,7 @@ namespace CIC {
     class GeneticElenent;
 
     /**
-     * mutate�θ��̤�����ʤ������ҥ��饹��
+     * mutateの効果を持たない遺伝子クラス。
      */
     class StableGene : public Gene {    
         unsigned short     elemIndex_;
@@ -51,10 +51,10 @@ namespace CIC {
         StableGene(void) : elemIndex_(0), alleleIndex_(0) {}
 
       /** Constructor.
-       * Allele����ꤷ�ơ�StableGene���֥������Ȥ��������롣
-       * ���������٤���ꤷ�ơ����ߥ�졼�����ˤ��
-       * �ġ���StableGene���֥������Ȥ�allele�򤭤��ˤ�StableGeneFactory���饹��
-       * �Ȥ����ȡ�
+       * Alleleを指定して、StableGeneオブジェクトを生成する。
+       * 遺伝子頻度を指定して、シミュレーションにより
+       * 個々のStableGeneオブジェクトのalleleをきめるにはStableGeneFactoryクラスを
+       * 使うこと。
        * @param gName  The identifier of this object.
        * @param aIdx an allele index.
        */
@@ -65,8 +65,8 @@ namespace CIC {
 
 
       /** Constructor.
-       *  ���Υ��󥹥ȥ饯���򥯥饤����ȥ����ɤ���ľ�ܸƤ�ǤϤʤ�ʤ���
-       *  Factory���饹���֥������Ȥ�𤷤ƸƤФ�뤳�Ȥ����ꤵ��Ƥ��롣
+       *  このコンストラクタをクライアントコードから直接呼んではならない。
+       *  Factoryクラスオブジェクトを介して呼ばれることが想定されている。
        */
         StableGene(index_type gene, index_type allele) 
 	  : elemIndex_(gene), alleleIndex_(allele) {}

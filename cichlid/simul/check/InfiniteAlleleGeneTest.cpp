@@ -49,8 +49,8 @@ test_getNewIndex2(void)
 }
 
 
-/* InfiniteAlleleGeneFactory¤ò»È¤Ã¤Æ
-   £±¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* InfiniteAlleleGeneFactoryã‚’ä½¿ã£ã¦
+   ï¼‘å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 InfiniteAlleleGeneTest::
 test_InfiniteAlleleGene_factory1(void)
@@ -63,8 +63,8 @@ test_InfiniteAlleleGene_factory1(void)
      delete pIAG; pIAG=0;
 }
 
-/* InfiniteAlleleGeneFactory¤Ë¤è¤ê
-   Á´¤¯Æ±¤¸2¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* InfiniteAlleleGeneFactoryã«ã‚ˆã‚Š
+   å…¨ãåŒã˜2å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 InfiniteAlleleGeneTest::
 test_InfiniteAlleleGene_factory2a(void)
@@ -84,8 +84,8 @@ test_InfiniteAlleleGene_factory2a(void)
 }
 
 
-/* InfiniteAlleleGeneFactory¤Ë¤è¤ê
-   °Û¤Ê¤ë2¸Ä¤Î¥ª¥Ö¥¸¥§¥¯¥È¤òºîÀ®¡¢ÇË´ş¤¹¤ë¡£*/
+/* InfiniteAlleleGeneFactoryã«ã‚ˆã‚Š
+   ç•°ãªã‚‹2å€‹ã®ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ä½œæˆã€ç ´æ£„ã™ã‚‹ã€‚*/
 void
 InfiniteAlleleGeneTest::
 test_InfiniteAlleleGene_factory2b(void)
@@ -112,7 +112,7 @@ test_InfiniteAlleleGene_factory2b(void)
 }
 
 
-/* ÂĞÎ©°äÅÁ»ÒÉÑÅÙ¤¬»ØÄê¤µ¤ì¤¿ÄÌ¤ê¤ÎÉÑÅÙ¤ÇÀ¸À®¤µ¤ì¤Æ¤¤¤ë¤«¤Î¥Æ¥¹¥È
+/* å¯¾ç«‹éºä¼å­é »åº¦ãŒæŒ‡å®šã•ã‚ŒãŸé€šã‚Šã®é »åº¦ã§ç”Ÿæˆã•ã‚Œã¦ã„ã‚‹ã‹ã®ãƒ†ã‚¹ãƒˆ
  */
 void
 InfiniteAlleleGeneTest::
@@ -153,7 +153,7 @@ test_AlleleFreqs(void)
 }
 
 
-/* »ØÄê¤·¤¿ÄÌ¤ê¤ÎÆÍÁ³ÊÑ°ÛÎ¨¤ÇÆÍÁ³ÊÑ°Û¤¬¤ª¤³¤Ã¤Æ¤¤¤ë¤«¤É¤¦¤«¤Î¥Æ¥¹¥È¡£ */
+/* æŒ‡å®šã—ãŸé€šã‚Šã®çªç„¶å¤‰ç•°ç‡ã§çªç„¶å¤‰ç•°ãŒãŠã“ã£ã¦ã„ã‚‹ã‹ã©ã†ã‹ã®ãƒ†ã‚¹ãƒˆã€‚ */
 void
 InfiniteAlleleGeneTest::
 test_Mutation(void)

@@ -35,8 +35,8 @@ using namespace CIC;
 
 namespace UTILS {
 
-    /** �󼡸����󥯥饹��
-        �󼡸�����ι��ֹ椪������ֹ�ϡ�(C����������˽���)0����Ϥޤ롣
+    /** 二次元配列クラス。
+        二次元配列の行番号および列番号は、(C言語の伝統に従い)0から始まる。
     */
     template <class T>
     class Array2D {
@@ -46,22 +46,22 @@ namespace UTILS {
         size_type   nRows_;
         size_type   nCols_;
 
-        T  defaultValue_;            // �ǥե���Ȥ���
+        T  defaultValue_;            // デフォルトの値
 
     public:
         map<vector<index_type>, T> data_;
 
         /** Default constructor.
-         *  ������0�ι��󥪥֥������Ȥ��������롣
+         *  サイズ0の行列オブジェクトを生成する。
          */
         Array2D(void) : nRows_(0), nCols_(0) {}
 
         /** Constructor.
-         * rows��cols��Σ�����������������롣
-         * ����ľ��ι�������Ǥ��ͤϲ����ݾڤ��ʤ���(���ߤ��ͤȤʤ롣)
+         * rows行cols列の２次元行列を生成する。
+         * 生成直後の行列の要素の値は何も保証しない。(ゴミの値となる。)
          */
         Array2D(size_type rows, size_type cols) :
-            nRows_(rows), nCols_(cols) // �Կ�������򵭲����롣
+            nRows_(rows), nCols_(cols) // 行数、列数を記憶する。
         {}
 
         /// destructor.
@@ -73,13 +73,13 @@ namespace UTILS {
             clear(); 
         }
 
-        /// ����������Ƥ����Ǥ��ͤ��������val�ˤ��롣
+        /// 行列内の全ての要素の値を引数の値valにする。
         virtual void       init(const T& val) {
             data_.clear();
             defaultValue_ = val;
         }
 
-        /// �����ǥե���ȥ��󥹥ȥ饯�����ƤФ줿ľ���Ʊ�����֤ˤ��롣
+        /// 行列をデフォルトコンストラクタが呼ばれた直後と同じ状態にする。
         virtual void     clear(void) {
             data_.clear();
             nRows_ = 0;
@@ -87,9 +87,9 @@ namespace UTILS {
         }
 
         /** 
-         *  �������r��c��ΰ��֤�����val�򥻥åȤ��롣
-         *  ����ιԤ��礭����r��꾮�����ä��ꡢ���������礭����c��꾮�����ä����ˤϡ�
-         *  ������礭������ưŪ���ѹ�����롣
+         *  行列中のr行c列の位置に要素valをセットする。
+         *  行列の行の大きさがrより小さかったり、行列の列の大きさがcより小さかった場合には、
+         *  行列の大きさが自動的に変更される。
          */
         virtual void    addElement(const size_type r, const size_type c, const T& val) 
         {
@@ -105,16 +105,16 @@ namespace UTILS {
             data_[index] = val;
         }
 
-        /// addElement(r, c)��Ʊ��
+        /// addElement(r, c)と同義
         virtual void    set(const size_type r, const size_type c, const T& val) { addElement(r, c, val); }
 
-        /** ��������ǤؤΥ�������.
-         *  �������r��c������Ǥ��֤���
-         *  �����ǻ��ꤵ�줿���Ǥ�¸�ߤ��ʤ��ä���硢����γ�ĥ�ϹԤ�줺���㳰�����Ф��롣
-         *  @param r �����������������Ǥι��ֹ档
-         *  @param c ���Ǥ����ֹ档
-         *  @note  ���ֹ桢���ֹ�Ȥ�0����Ϥޤ������Ǥ��롣
-         *  @exception RecoverableException(ARGUMENT) �������ͤ�������礭����ۤ��Ƥ��롣
+        /** 行列の要素へのアクセス.
+         *  行列中のr行c列の要素を返す。
+         *  引数で指定された要素が存在しなかった場合、行列の拡張は行われず、例外を送出する。
+         *  @param r アクセスしたい要素の行番号。
+         *  @param c 要素の列番号。
+         *  @note  行番号、列番号とも0から始まる整数である。
+         *  @exception RecoverableException(ARGUMENT) 引数の値が行列の大きさを越えている。
          */
         virtual T&       at(const size_type r, const size_type c)       { 
             if (r < nRows() && c < nColumns()) {
@@ -142,13 +142,13 @@ namespace UTILS {
             }
         }
 
-        /** ��������ǤؤΥ�������.
-         *  �������r��c������Ǥ��֤���
-         *  �����ǻ��ꤵ�줿���Ǥ�¸�ߤ��ʤ��ä���硢����γ�ĥ�ϹԤ�줺���㳰�����Ф��롣
-         *  @param r �����������������Ǥι��ֹ档
-         *  @param c ���Ǥ����ֹ档
-         *  @note  ���ֹ桢���ֹ�Ȥ�0����Ϥޤ������Ǥ��롣
-         *  @exception RecoverableException(ARGUMENT) �������ͤ�������礭����ۤ��Ƥ��롣
+        /** 行列の要素へのアクセス.
+         *  行列中のr行c列の要素を返す。
+         *  引数で指定された要素が存在しなかった場合、行列の拡張は行われず、例外を送出する。
+         *  @param r アクセスしたい要素の行番号。
+         *  @param c 要素の列番号。
+         *  @note  行番号、列番号とも0から始まる整数である。
+         *  @exception RecoverableException(ARGUMENT) 引数の値が行列の大きさを越えている。
          */
         virtual const T& at(const size_type r, const size_type c) const  { 
             if (r < nRows() && c < nColumns()) {
@@ -170,25 +170,25 @@ namespace UTILS {
             }
         } 
 
-        /// �Կ����֤���
+        /// 行数を返す。
         virtual size_type nRows(void) const { return nRows_;}
 
-        /// ������֤���
+        /// 列数を返す。
         virtual size_type nColumns(void) const { return nCols_; }
 
-        /// ���Ǥ��������֤���
+        /// 要素の総数を返す。
         virtual size_type size(void) const { return nRows()*nColumns(); }
 
-        /** ������礭�����ѹ�����.
-         *  �������ä��ͤϡ����Τޤ��ݻ�����롣
-         *  �㤨�У��ԣ���ι��������(0, 0)���ͤ�0�Ǥ��ꡢ���ԣ���ι����resize���줿��硢
-         *  ����(0,0)���ͤ����Ѥ�餺0�Ǥ��뤳�Ȥ��ݾڤ���롣
+        /** 行列の大きさを変更する.
+         *  以前あった値は、そのまま保持される。
+         *  例えば１行１列の行列の要素(0, 0)の値が0であり、１行２列の行列にresizeされた場合、
+         *  要素(0,0)の値は相変わらず0であることが保証される。
          */
         virtual void resize(const size_type r, const size_type c) {
             nRows_ = r;
             nCols_ = c;
 
-            // �Ϥ߽Ф��ǡ�����õ�롣
+            // はみ出たデータを消去する。
             map<vector<size_type>, T>::iterator p;
             for (p=data_.begin(); p!=data_.end(); p++) {
                 if ( ((*p).first)[0] >= r  ||  ((*p).first)[1] >= c )
@@ -196,9 +196,9 @@ namespace UTILS {
             }
         }
 
-        /** ����Υǡ�����XML�������֤�.
-         * @return �����XML�����Υǡ�����string�����֤�������Υ�������0�ΤȤ��ϡ���ʸ�����֤���롣
-         * @note   ��������Ǥϡ�UTILS::toString()�ؿ��ˤ��ʸ������Ѵ���ǽ�Ǥʤ���Фʤ�ʤ���
+        /** 行列のデータをXML形式で返す.
+         * @return 行列のXML形式のデータをstring型で返す。行列のサイズが0のときは、空文字列が返される。
+         * @note   行列の要素は、UTILS::toString()関数により文字列に変換可能でなければならない。
          */
         virtual string asXML(void) const {
             string ret;

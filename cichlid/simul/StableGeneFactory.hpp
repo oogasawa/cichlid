@@ -37,7 +37,7 @@
 namespace CIC {
 
     /**
-     * StableGene§Œ•’•°•Ø•»•Í°º•Ø•È•π°£
+     * StableGene„ÅÆ„Éï„Ç°„ÇØ„Éà„É™„Éº„ÇØ„É©„Çπ„ÄÇ
      *
      */
     class StableGeneFactory : public GeneticElementFactory {

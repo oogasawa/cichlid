@@ -7,7 +7,7 @@ using namespace CIC;
 using namespace UTILS;
 using namespace std;
 
-/* 1¸ÄÂÎ¤«¤é¤Ê¤ëPhenotype¥ª¥Ö¥¸¥§¥¯¥È¤òÀ¸À®¤¹¤ë¡£*/
+/* 1å€‹ä½“ã‹ã‚‰ãªã‚‹Phenotypeã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ç”Ÿæˆã™ã‚‹ã€‚*/
 void
 PhenotypeTest::
 test_construct0(void)
@@ -18,7 +18,7 @@ test_construct0(void)
     //    cout << pPh->asXML() << endl;
 }
 
-//     /* 1¸ÄÂÎ¤«¤é¤Ê¤ëPhenotype¥ª¥Ö¥¸¥§¥¯¥È¤òÀ¸À®¤¹¤ë¡£*/
+//     /* 1å€‹ä½“ã‹ã‚‰ãªã‚‹Phenotypeã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ç”Ÿæˆã™ã‚‹ã€‚*/
 //     void
 //     PhenotypeTest::
 //     test_factory1b(void)
@@ -48,7 +48,7 @@ test_construct0(void)
 
 //     }
 
-//     /* 1¸ÄÂÎ¤«¤é¤Ê¤ëPhenotype¥ª¥Ö¥¸¥§¥¯¥È¤òÀ¸À®¤¹¤ë¡£*/
+//     /* 1å€‹ä½“ã‹ã‚‰ãªã‚‹Phenotypeã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ç”Ÿæˆã™ã‚‹ã€‚*/
 //     void
 //     PhenotypeTest::
 //     test_factorySPa(void)

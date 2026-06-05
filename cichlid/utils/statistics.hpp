@@ -117,7 +117,7 @@ namespace UTILS {
 
 
     /**
-     *   ¥«¥¤¼«¾èÅ¬¹çÅÙ¸¡Äê¤ÎÅı·×ÎÌ¤ò·×»»¤¹¤ë¡£
+     *   ã‚«ã‚¤è‡ªä¹—é©åˆåº¦æ¤œå®šã®çµ±è¨ˆé‡ã‚’è¨ˆç®—ã™ã‚‹ã€‚
      */
     double chi2_goodness_of_fit(const vector<double>& data, const vector<double>& pred);
 

@@ -93,16 +93,16 @@ namespace CIC {
     }
 
 
-    /** �����ΤΤ����ΰ�ǵ����������Ѱۤο���Poissonʬ�ۤ˽�����ΤȤ��롣
-        Poissonʬ�ۤ����夢���ꡢ�����Τ�����������Ѱ۲����Ϳ���롣
-        Ϳ����줿����������Ѱۤ������Τ˰��ͤ�ʬ�ۤ����롣
+    /** 染色体のある領域で起こる突然変異の数はPoisson分布に従うものとする。
+        Poisson分布は世代あたり、染色体あたりの突然変異回数を与える。
+        与えられた回数の突然変異を染色体に一様に分布させる。
     */
     void
     IsmRec::
     mutate(void)
     {
 
-        unsigned int num = rand_Poisson(getLambda()); // �����Ѱۤβ��
+        unsigned int num = rand_Poisson(getLambda()); // 突然変異の回数
 
         for (size_type i=0; i<num; i++) {
             entity_.insert(UTILS::rand_Flat(getRangeFrom(), getRangeTo()));
@@ -110,9 +110,9 @@ namespace CIC {
     }
 
     /**
-      ����pGE�ȡ�this�Ȥδ֤��ȴ�����Ԥ����ȴ�����Ԥä���̤�������(����)���֤���
-      �Ͽ޴ؿ���Haldane���Ͽ޴ؿ������ꤵ�줿��ΤȲ��ꤵ��Ƥ��롣
-      ��̤������Τ�Name��this��Name��Ʊ����ΤȤʤ롣
+      引数pGEと、thisとの間で組換えを行う。組換えを行った結果の染色体(１本)を返す。
+      地図関数はHaldaneの地図関数が指定されたものと仮定されている。
+      結果の染色体のNameはthisのNameと同じものとなる。
     */
     GeneticElement*
     IsmRec::
@@ -129,7 +129,7 @@ namespace CIC {
             throw err;
         }
         else {
-            // this��PHChromR�Τɤ����ͳ�褹�������Τ��֤����򥷥ߥ�졼�Ȥ��롣
+            // thisとPHChromRのどちらに由来する染色体を返すかをシミュレートする。
             if (UTILS::rand_Bernoulli(0.5) == 0) {
                 pCh1 = this; pCh2 = pHChromR;
             }
@@ -137,8 +137,8 @@ namespace CIC {
                 pCh1 = pHChromR; pCh2 = this;  // deep copy.
             }
         
-            // �ȴ������֤�ɽ���٥��ȥ�������
-            unsigned int num = rand_Poisson( getLength() / 100.0 ); // �ȴ����β��
+            // 組換え位置を表すベクトルを作成。
+            unsigned int num = rand_Poisson( getLength() / 100.0 ); // 組換えの回数
             vector<double> rec;
             rec.push_back(getRangeFrom());
             for (size_type i=0; i<num; i++) {
@@ -154,7 +154,7 @@ namespace CIC {
             dbg.print();
 #endif
 
-            // �ȴ����٥��ȥ�򸵤ˡ������������Τ��롣
+            // 組換えベクトルを元に、新しい染色体を作る。
             pRet = new IsmRec(getName(), pFactory_);
             for (size_type i=0; i<rec.size()-1; i++) {
                 if (i%2==0) {

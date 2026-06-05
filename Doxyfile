@@ -836,3 +836,6 @@ BIN_ABSPATH            =
 # the documentation for these projects as well.
 
 EXT_DOC_PATHS          = 
+
+# Ensure UTF-8 source reading (sources converted from EUC-JP to UTF-8)
+INPUT_ENCODING = UTF-8

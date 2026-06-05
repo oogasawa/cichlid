@@ -1,6 +1,6 @@
 
 /* Simulation of familial relative risk.  */
-/* Ã±°ì°äÅÁÀ­¼À´µ¥â¥Ç¥ë */
+/* å˜ä¸€éºä¼æ€§ç–¾æ‚£ãƒ¢ãƒ‡ãƒ« */
 /* */
 
 #include <getopt.h>
@@ -390,7 +390,7 @@ main(int argc, char* argv[])
         SimpleDiploidFactory* pDF = new SimpleDiploidFactory;
         pDF->addGeneticElementFactory(pSF, "T", BOTH);
 
-        // ²È·Ï¿Ş
+        // å®¶ç³»å›³
         PedigreeFactory* pPF = new PedigreeFactory;
         pPF->addMember("gf1", pDF);
         pPF->addMember("gm1", pDF);

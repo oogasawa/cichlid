@@ -38,9 +38,9 @@ namespace CIC {
     class ChromosomeFactory;
 
     /** 
-     * £±ËÜ¤ÎÀ÷¿§ÂÎ¤òÉ½¤¹¥¯¥é¥¹¡£Â¾¤ÎGeneticElement¤ÎÎó¤ò½êÍ­¤¹¤ë¡£
-     * GeneticElement¤Î´Ö¤Îµ÷Î¥¤Ï¥»¥ó¥È¥í¥á¥¢¤ò¸¶ÅÀ¤È¤·¤¿°äÅÁÃÏ¿Şµ÷Î¥¤Ç·×¤é¤ì¤ë¡£
-     * Ã±°Ì¤Ï¥»¥ó¥Á¥â¥ë¥¬¥ó¡£
+     * ï¼‘æœ¬ã®æŸ“è‰²ä½“ã‚’è¡¨ã™ã‚¯ãƒ©ã‚¹ã€‚ä»–ã®GeneticElementã®åˆ—ã‚’æ‰€æœ‰ã™ã‚‹ã€‚
+     * GeneticElementã®é–“ã®è·é›¢ã¯ã‚»ãƒ³ãƒˆãƒ­ãƒ¡ã‚¢ã‚’åŸç‚¹ã¨ã—ãŸéºä¼åœ°å›³è·é›¢ã§è¨ˆã‚‰ã‚Œã‚‹ã€‚
+     * å˜ä½ã¯ã‚»ãƒ³ãƒãƒ¢ãƒ«ã‚¬ãƒ³ã€‚
      * 
      */
     class Chromosome : public GeneticElement {
@@ -48,7 +48,7 @@ namespace CIC {
         index_type              Index_;
         vector<GeneticElement*> loci_;
 
-        // À÷¿§ÂÎ¤ÎÀßÄê¡£°äÅÁ»ÒºÂ¤Îµ÷Î¥¤Î¾ğÊó¤ò»ı¤Ä¡£
+        // æŸ“è‰²ä½“ã®è¨­å®šã€‚éºä¼å­åº§ã®è·é›¢ã®æƒ…å ±ã‚’æŒã¤ã€‚
         ChromosomeFactory*      pFactory_;
 
     public:
@@ -80,11 +80,11 @@ namespace CIC {
 
         virtual void  setName(const string& name) {Index_ = theElementNames().addName(name);}
 
-        // »Ò¥ª¥Ö¥¸¥§¥¯¥È¤Î´ÉÍı
-        /// À÷¿§ÂÎ¤ËGeneticElement¤ò²Ã¤¨¤ë¡£Deep copy¤µ¤ì¤ë¡£
+        // å­ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã®ç®¡ç†
+        /// æŸ“è‰²ä½“ã«GeneticElementã‚’åŠ ãˆã‚‹ã€‚Deep copyã•ã‚Œã‚‹ã€‚
         virtual void             addElement(GeneticElement*);
 
-        /// À÷¿§ÂÎ¤¬»ı¤Ã¤Æ¤¤¤ëGeneticElement¤Ø¤Î¥İ¥¤¥ó¥¿¤òÊÖ¤¹¡£Shallow copy¡£
+        /// æŸ“è‰²ä½“ãŒæŒã£ã¦ã„ã‚‹GeneticElementã¸ã®ãƒã‚¤ãƒ³ã‚¿ã‚’è¿”ã™ã€‚Shallow copyã€‚
         virtual GeneticElement*  getElement(index_type locIndex) const;
 
 

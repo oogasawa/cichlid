@@ -32,7 +32,7 @@
 
 namespace CIC {   
 
-    /** SimpleDiploid¥ª¥Ö¥¸¥§¥¯¥È¤òÀ¸À®¤¹¤ë¡£
+    /** SimpleDiploidã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ç”Ÿæˆã™ã‚‹ã€‚
      */
     Organism*
     SimpleDiploidFactory::
@@ -97,7 +97,7 @@ namespace CIC {
     }
 
     /**
-     * Ï¢º¿·²¤Î¿ô¤ò¤«¤¨¤¹¡£
+     * é€£é–ç¾¤ã®æ•°ã‚’ã‹ãˆã™ã€‚
      * 
      */
     size_type

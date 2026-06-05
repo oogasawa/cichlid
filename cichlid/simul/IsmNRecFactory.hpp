@@ -35,7 +35,7 @@ using namespace std;
 
 class GeneticElement;
 
-/** •Ø•È•πInfiniteSiteChromR§Œ•’•°•Ø•»•Í°º•Ø•È•π°£
+/** „ÇØ„É©„ÇπInfiniteSiteChromR„ÅÆ„Éï„Ç°„ÇØ„Éà„É™„Éº„ÇØ„É©„Çπ„ÄÇ
  * 
  */
 class IsmNRecFactory : public GeneticElementFactory {

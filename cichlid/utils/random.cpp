@@ -53,7 +53,7 @@ namespace UTILS{
   /** This function returns either 0 or 1, 
    *    the result of a Bernoulli trial with probability p. 
    * \pre 0<= p <= 1
-   * \post Ìá¤êÃÍ¤¬1¤È¤Ê¤ë³ÎÎ¨¤Ïp¡¢Ìá¤êÃÍ¤¬0¤È¤Ê¤ë³ÎÎ¨¤¬1-p¡£
+   * \post æˆ»ã‚Šå€¤ãŒ1ã¨ãªã‚‹ç¢ºç‡ã¯pã€æˆ»ã‚Šå€¤ãŒ0ã¨ãªã‚‹ç¢ºç‡ãŒ1-pã€‚
    */
     unsigned int 
     rand_Bernoulli(double p) 
@@ -73,9 +73,9 @@ namespace UTILS{
 
 
     /**
-     * °ú¿ôfreqs¤Ç»ØÄê¤µ¤ì¤¿ÉÑÅÙÊ¬ÉÛ¤Ë½¾¤¤¡¢ÂŞ¤«¤é£±Í×ÁÇ¤ò¥é¥ó¥À¥à¤ËÃê½Ğ¤¹¤ë¡£
-     * \pre freqs¤ÎÁ´¤Æ¤ÎÍ×ÁÇ¤Ï0°Ê¾å1°Ê²¼¤Ç¡¢Á´¤Æ¤ÎÍ×ÁÇ¤ÎÁíÏÂ¤Ï1.0
-     * \post Ìá¤êÃÍ¤¬i¤È¤Ê¤ë³ÎÎ¨¤Ïfreq[i]¡£ ¤¿¤À¤·i>=freq.size()¤Ê¤é¤Ğ³ÎÎ¨¤Ï0
+     * å¼•æ•°freqsã§æŒ‡å®šã•ã‚ŒãŸé »åº¦åˆ†å¸ƒã«å¾“ã„ã€è¢‹ã‹ã‚‰ï¼‘è¦ç´ ã‚’ãƒ©ãƒ³ãƒ€ãƒ ã«æŠ½å‡ºã™ã‚‹ã€‚
+     * \pre freqsã®å…¨ã¦ã®è¦ç´ ã¯0ä»¥ä¸Š1ä»¥ä¸‹ã§ã€å…¨ã¦ã®è¦ç´ ã®ç·å’Œã¯1.0
+     * \post æˆ»ã‚Šå€¤ãŒiã¨ãªã‚‹ç¢ºç‡ã¯freq[i]ã€‚ ãŸã ã—i>=freq.size()ãªã‚‰ã°ç¢ºç‡ã¯0
     */
     CIC::size_type
     pick_up(const vector<double>& freqs)
@@ -106,7 +106,7 @@ namespace UTILS{
    * The objects are sampled "without" replacement.
    *
    * \pre n >= k, n>=0, k>=0.
-   * \post C(n, k)¸Ä¤Î¿ô¤ÎÁÈ¤ß¹ç¤ï¤»¤Î¤¤¤º¤ì¤¬ÆÀ¤é¤ì¤ë¤«¤ÏÅù³ÎÎ¨¡£
+   * \post C(n, k)å€‹ã®æ•°ã®çµ„ã¿åˆã‚ã›ã®ã„ãšã‚ŒãŒå¾—ã‚‰ã‚Œã‚‹ã‹ã¯ç­‰ç¢ºç‡ã€‚
    */
     vector<unsigned int> choose(unsigned int n, unsigned int k)
     {
@@ -126,7 +126,7 @@ namespace UTILS{
    * taken randomly from the n elemnts of the array [0..n-1]. 
    * The objects are sampled "with" replacement.
    *
-   * \post n^k¸Ä¤Î¿ô¤ÎÁÈ¤ß¹ç¤ï¤»¤Î¤¤¤º¤ì¤¬ÆÀ¤é¤ì¤ë¤«¤ÏÅù³ÎÎ¨¡£
+   * \post n^kå€‹ã®æ•°ã®çµ„ã¿åˆã‚ã›ã®ã„ãšã‚ŒãŒå¾—ã‚‰ã‚Œã‚‹ã‹ã¯ç­‰ç¢ºç‡ã€‚
    */
     vector<unsigned int> rand_sample(unsigned int n, unsigned int k)
     {

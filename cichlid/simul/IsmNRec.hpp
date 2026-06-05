@@ -39,10 +39,10 @@ namespace CIC {
     using namespace UTILS;
 
     /** 
-     * Infinite Site Model�˽���1�ܤ������Τ�ɽ�����饹��
-     * ��locus��bi-allelic�Ǥ���Ȳ��ꤵ��롣
-     * GeneticElement�δ֤ε�Υ�ϥ���ȥ��ᥢ�����Ȥ��������Ͽ޵�Υ�Ƿפ��롣
-     * ñ�̤ϥ������륬��
+     * Infinite Site Modelに従う1本の染色体を表すクラス。
+     * 各locusはbi-allelicであると仮定される。
+     * GeneticElementの間の距離はセントロメアを原点とした遺伝地図距離で計られる。
+     * 単位はセンチモルガン。
      * 
      */
     class IsmNRec : public InfiniteSiteModel {
@@ -103,13 +103,13 @@ namespace CIC {
             entity_.insert(sites.begin(), sites.end());
         }
 
-//         /** ���������Τ������ǻ��ꤵ�줿�����Ȥ���äƤ��뤫
-//             (���ꤵ�줿�����Ȥ��Ѱۤ��Ƥ��뤫�ɤ���)��ӥåȥ٥��ȥ�η��Ǥ�������
+//         /** この染色体が引数で指定されたサイトを持っているか
+//             (指定されたサイトが変異しているかどうか)をビットベクトルの形でかえす。
 //          */
 //         unsigned int hasSites(const vector<double>& sites) const;
         
-//         /** ���������Τ������ǻ��ꤵ�줿�����Ȥ���äƤ��뤫
-//             (���ꤵ�줿�����Ȥ��Ѱۤ��Ƥ��뤫�ɤ���)��ӥåȥ٥��ȥ�η��Ǥ�������
+//         /** この染色体が引数で指定されたサイトを持っているか
+//             (指定されたサイトが変異しているかどうか)をビットベクトルの形でかえす。
 //          */
 //         unsigned int hasSites(double s1, double s2) const;
 

@@ -42,7 +42,7 @@ test_BinaryVector(void)
 
 }
 
-/* ¶õ¤Îvector¤òÊÑ´¹¤¹¤ë¡£¶õÊ¸»úÎó¤ËÊÑ´¹¤µ¤ì¤ë¡£*/
+/* ç©ºã®vectorã‚’å¤‰æ›ã™ã‚‹ã€‚ç©ºæ–‡å­—åˆ—ã«å¤‰æ›ã•ã‚Œã‚‹ã€‚*/
 void
 UtilsTest::
 test_toString_vec(void)

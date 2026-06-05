@@ -79,7 +79,7 @@ namespace CIC {
     };
 
 
-    /** ≤»∑œ(pedigree)§À¥ÿ§π§Îfactory•Ø•È•π
+    /** ÂÆ∂Á≥ª(pedigree)„Å´Èñ¢„Åô„Çãfactory„ÇØ„É©„Çπ
      * 
      */
     class PedigreeFactory { 

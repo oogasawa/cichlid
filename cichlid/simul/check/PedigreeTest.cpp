@@ -5,7 +5,7 @@
 
 namespace CIC {
 
-    /* 1¸ÄÂÎ¤«¤é¤Ê¤ëPedigree¥ª¥Ö¥¸¥§¥¯¥È¤òÀ¸À®¤¹¤ë¡£*/
+    /* 1å€‹ä½“ã‹ã‚‰ãªã‚‹Pedigreeã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ç”Ÿæˆã™ã‚‹ã€‚*/
     void
     PedigreeTest::
     test_factory1a(void)
@@ -30,7 +30,7 @@ namespace CIC {
 
     }
 
-    /* 1¸ÄÂÎ¤«¤é¤Ê¤ëPedigree¥ª¥Ö¥¸¥§¥¯¥È¤òÀ¸À®¤¹¤ë¡£*/
+    /* 1å€‹ä½“ã‹ã‚‰ãªã‚‹Pedigreeã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ç”Ÿæˆã™ã‚‹ã€‚*/
     void
     PedigreeTest::
     test_factory1b(void)
@@ -60,7 +60,7 @@ namespace CIC {
 
     }
 
-    /* 1¸ÄÂÎ¤«¤é¤Ê¤ëPedigree¥ª¥Ö¥¸¥§¥¯¥È¤òÀ¸À®¤¹¤ë¡£*/
+    /* 1å€‹ä½“ã‹ã‚‰ãªã‚‹Pedigreeã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã‚’ç”Ÿæˆã™ã‚‹ã€‚*/
     void
     PedigreeTest::
     test_factorySPa(void)

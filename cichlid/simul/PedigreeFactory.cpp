@@ -85,7 +85,7 @@ namespace CIC {
         return pPed;
     }
 
-    /** founder¤ÎName¤Îvector¤òÊÖ¤¹¡£
+    /** founderã®Nameã®vectorã‚’è¿”ã™ã€‚
      */
     vector<string>
     PedigreeFactory::

@@ -38,9 +38,9 @@ namespace UTILS {
     using namespace std;
 
     /**
-       Íğ¿ôÈ¯À¸¥ë¡¼¥Á¥ó¡£GNU Scientific Library¤ÎÍğ¿ôÈ¯À¸¥ë¡¼¥Á¥ó¤ÎC++¤Ë¤è¤ë¥é¥Ã¥Ñ¡¼¥¯¥é¥¹¡£
-       ÄÌ¾ï¡¢¥ª¥Ö¥¸¥§¥¯¥È¤ÏSingleton¤È¤·¤ÆÍøÍÑ¤µ¤ì¤ë¡£
-       ¤³¤Î¥¯¥é¥¹¤Î¥á¥½¥Ã¥É¤ò¥æ¡¼¥¶¡¼¤¬Ä¾ÀÜÍøÍÑ¤¹¤ë¤³¤È¤Ï¤Ê¤¤¡£
+       ä¹±æ•°ç™ºç”Ÿãƒ«ãƒ¼ãƒãƒ³ã€‚GNU Scientific Libraryã®ä¹±æ•°ç™ºç”Ÿãƒ«ãƒ¼ãƒãƒ³ã®C++ã«ã‚ˆã‚‹ãƒ©ãƒƒãƒ‘ãƒ¼ã‚¯ãƒ©ã‚¹ã€‚
+       é€šå¸¸ã€ã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã¯Singletonã¨ã—ã¦åˆ©ç”¨ã•ã‚Œã‚‹ã€‚
+       ã“ã®ã‚¯ãƒ©ã‚¹ã®ãƒ¡ã‚½ãƒƒãƒ‰ã‚’ãƒ¦ãƒ¼ã‚¶ãƒ¼ãŒç›´æ¥åˆ©ç”¨ã™ã‚‹ã“ã¨ã¯ãªã„ã€‚
     */
     class random {
     
@@ -114,8 +114,8 @@ namespace UTILS {
     vector<unsigned int> choose(size_type n, size_type k);
 
 
-  /** GNU Scientifie Library¤¬Äó¶¡¤¹¤ërandom number generator¤ò
-   *  STL¤«¤éÍøÍÑ²ÄÇ½¤Ë¤¹¤ë¤¿¤á¤Î¥é¥Ã¥Ñ¡¼¥¯¥é¥¹¡£
+  /** GNU Scientifie LibraryãŒæä¾›ã™ã‚‹random number generatorã‚’
+   *  STLã‹ã‚‰åˆ©ç”¨å¯èƒ½ã«ã™ã‚‹ãŸã‚ã®ãƒ©ãƒƒãƒ‘ãƒ¼ã‚¯ãƒ©ã‚¹ã€‚
    */
     class random_number_generator {
     public:

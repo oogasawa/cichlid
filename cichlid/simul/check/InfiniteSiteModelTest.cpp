@@ -6,8 +6,8 @@
 
 using namespace CIC;
 
-/* segregation site¤ò»ı¤¿¤Ê¤¤
-   2¤Ä¤ÎInfiniteSiteModel¥ª¥Ö¥¸¥§¥¯¥È¤ËÂĞ¤¹¤ë¥Æ¥¹¥È */
+/* segregation siteã‚’æŒãŸãªã„
+   2ã¤ã®InfiniteSiteModelã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã«å¯¾ã™ã‚‹ãƒ†ã‚¹ãƒˆ */
 void
 InfiniteSiteModelTest::
 test_countMismatch0(void)
@@ -30,8 +30,8 @@ test_countMismatch0(void)
     delete pChrom1; delete pChrom2;
 }
 
-/* segregation site¤ò£±¸Ä¤À¤±»ı¤Ä
-   2¤Ä¤ÎInfiniteSiteModel¥ª¥Ö¥¸¥§¥¯¥È¤ËÂĞ¤¹¤ë¥Æ¥¹¥È */
+/* segregation siteã‚’ï¼‘å€‹ã ã‘æŒã¤
+   2ã¤ã®InfiniteSiteModelã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã«å¯¾ã™ã‚‹ãƒ†ã‚¹ãƒˆ */
 void
 InfiniteSiteModelTest::
 test_countMismatch1(void)
@@ -59,8 +59,8 @@ test_countMismatch1(void)
 }
 
 
-/* segregation site¤ò1¸Ä¤º¤Ä»ı¤Ä
-   2¤Ä¤ÎInfiniteSiteModel¥ª¥Ö¥¸¥§¥¯¥È¤ËÂĞ¤¹¤ë¥Æ¥¹¥È */
+/* segregation siteã‚’1å€‹ãšã¤æŒã¤
+   2ã¤ã®InfiniteSiteModelã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã«å¯¾ã™ã‚‹ãƒ†ã‚¹ãƒˆ */
 void
 InfiniteSiteModelTest::
 test_countMismatch2(void)
@@ -90,8 +90,8 @@ test_countMismatch2(void)
     delete pChrom1; delete pChrom2;
 }
 
-/* ¶¦ÄÌ¤Îsegregation site¤ò1¸Ä¤È¡¢°Û¤Ê¤ësite¤ò1¸Ä»ı¤Ä
-   2¤Ä¤ÎInfiniteSiteModel¥ª¥Ö¥¸¥§¥¯¥È¤ËÂĞ¤¹¤ë¥Æ¥¹¥È */
+/* å…±é€šã®segregation siteã‚’1å€‹ã¨ã€ç•°ãªã‚‹siteã‚’1å€‹æŒã¤
+   2ã¤ã®InfiniteSiteModelã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã«å¯¾ã™ã‚‹ãƒ†ã‚¹ãƒˆ */
 void
 InfiniteSiteModelTest::
 test_countMismatch3(void)
@@ -122,8 +122,8 @@ test_countMismatch3(void)
 }
 
 
-/* ¶¦ÄÌ¤Îsegregation site¤ò1¸Ä¤È¡¢°Û¤Ê¤ësite¤ò1¸Ä»ı¤Ä
-   2¤Ä¤ÎInfiniteSiteModel¥ª¥Ö¥¸¥§¥¯¥È¤ËÂĞ¤¹¤ë¥Æ¥¹¥È */
+/* å…±é€šã®segregation siteã‚’1å€‹ã¨ã€ç•°ãªã‚‹siteã‚’1å€‹æŒã¤
+   2ã¤ã®InfiniteSiteModelã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã«å¯¾ã™ã‚‹ãƒ†ã‚¹ãƒˆ */
 void
 InfiniteSiteModelTest::
 test_countMismatch4(void)
@@ -155,8 +155,8 @@ test_countMismatch4(void)
 
 
 
-/* ¶¦ÄÌ¤Îsegregation site¤ò1¸Ä¤È¡¢°Û¤Ê¤ësite¤ò1¸Ä¤º¤Ä»ı¤Ä
-   2¤Ä¤ÎInfiniteSiteModel¥ª¥Ö¥¸¥§¥¯¥È¤ËÂĞ¤¹¤ë¥Æ¥¹¥È */
+/* å…±é€šã®segregation siteã‚’1å€‹ã¨ã€ç•°ãªã‚‹siteã‚’1å€‹ãšã¤æŒã¤
+   2ã¤ã®InfiniteSiteModelã‚ªãƒ–ã‚¸ã‚§ã‚¯ãƒˆã«å¯¾ã™ã‚‹ãƒ†ã‚¹ãƒˆ */
 void
 InfiniteSiteModelTest::
 test_countMismatch5(void)

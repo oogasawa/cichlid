@@ -99,7 +99,7 @@ namespace UTILS {
     }
 
 
-    /** ¾®¿ôÅÀ°Ê²¼¤ÎÀÚ¼Î¤Æ¤Ë¤è¤êdouble·¿¤òunsigned int·¿¤ËÊÑ´¹¡£
+    /** å°æ•°ç‚¹ä»¥ä¸‹ã®åˆ‡æ¨ã¦ã«ã‚ˆã‚Šdoubleå‹ã‚’unsigned intå‹ã«å¤‰æ›ã€‚
      */
     unsigned int
     toUInt(double num)

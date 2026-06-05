@@ -70,22 +70,22 @@ namespace UTILS {
     };
 
     /**
-     * �㳰�����ν�貾�ۥ��饹.
-     * ��ݥ��饹��RecoverableException��FatalException������ࡣ
-     * �㳰�μ���ϡ�Exception���饹��static������Ѥ��ƻ��ꤹ�롣
-     * �㳰�μ����LOGIC(�������顼), RUNTIME(�¹Ի����顼)�����UNEXPECTED�Σ����ढ�롣
-     * �������顼�Ϲ��˺�ʬ����Ƥ��ꡢARGUMENT(invalid argument; ����������), 
-     * CAST(bad cast; �Բ�ǽ�ʥ��㥹��)�Σ����फ��ʤ롣
-     * �¹Ի����顼���ʬ����Ƥ��ꡢOUT_OF_RANGE(�׻���̤���̣�Τ����ϰϤ�ۤ���)
-     * OVERFLOW, UNDERFLOW�����INCOMPATIBLE(���Ϲ�äƤ��뤬����̣�ξ�Ǥ�����������Ƥ��ʤ�)�Σ����फ��ʤ롣
+     * 例外処理の純粋仮想クラス.
+     * 具象クラスはRecoverableExceptionとFatalExceptionの二種類。
+     * 例外の種類は、Exceptionクラスのstatic定数を用いて指定する。
+     * 例外の種類はLOGIC(論理エラー), RUNTIME(実行時エラー)およびUNEXPECTEDの３種類ある。
+     * 論理エラーは更に細分されており、ARGUMENT(invalid argument; 引数が不正), 
+     * CAST(bad cast; 不可能なキャスト)の２種類からなる。
+     * 実行時エラーも細分されており、OUT_OF_RANGE(計算結果が意味のある範囲を越えた)
+     * OVERFLOW, UNDERFLOWおよびINCOMPATIBLE(型は合っているが、意味の上でこの操作が許されていない)の４種類からなる。
      *
      * @example:
-     // �㳰��throw�����硣
+     // 例外をthrowする場合。
      func(int arg)
      {
      if ( .. some condition ..)
-     // �����ư��
-     else { // �����ʰ���(invalid argument)�Ȥ����㳰��throw���롣
+     // 正常な動作
+     else { // 不正な引数(invalid argument)という例外をthrowする。
      UTILS::RecoverableException err(UTILS::Exception::ARGUMENT, 
      __FILE__, __LINE__);
      err.addStatus("The value of the argument", UTILS::toString(arg));
@@ -93,7 +93,7 @@ namespace UTILS {
      }
      }
  
-     // �㳰��catch�����硣
+     // 例外をcatchする場合。
      // ...
      catch (UTILS::RecoverableException& err) {
      cerr << err.report(__FILE__, __LINE__, "where is this") << endl;
@@ -122,7 +122,7 @@ namespace UTILS {
 #endif
         }    
 
-        /// �㳰�μ����ɽ�����顼�����ɤ��������.
+        /// 例外の種類を表すエラーコードを取得する.
         virtual ErrorCodeType getErrorCode(void) const = 0;
 
         /// Return a file name where the exception is thrown.
@@ -131,23 +131,23 @@ namespace UTILS {
         /// Return a line number where the exception is thrown.
         virtual int           getLine(void) const = 0;   
 
-        /// ���顼���������Ȥ��ξ���(�ѥ�᡼������)���֤��� 
+        /// エラーが起きたときの状況(パラメータの値)を返す。 
         virtual StrArrayType  getStatus(void) const = 0;
 
-        /// ���顼�θ����ʤɤ˴ؤ����տ�Ū�ʥ�å��������֤���
+        /// エラーの原因などに関する付随的なメッセージを返す。
         virtual string        getMessage(void) const = 0;
 
-        /** �㳰����𤹤롣
-         *  �㳰��catch�����Ȥ��ˡ��㳰��throw���줿�Ȥ��ξ������ݡ��Ȥ��뤿��˻Ȥ��롣
+        /** 例外を報告する。
+         *  例外をcatchしたときに、例外がthrowされたときの状況をレポートするために使われる。
          */
         virtual string        report(void) const ;
 
-        /** �㳰����𤹤롣
-         *  �㳰��catch�����Ȥ��ˡ��㳰��throw���줿�Ȥ��ξ�����
-         *  �㳰��catch�����Ȥ��ξ�����ξ�����ݡ��Ȥ�����Ū���Ѥ����롣
-         *  @param file �㳰��catch���줿�ե������̾��
-         *  @param line �㳰��catch���줿�����ι��ֹ�
-         *  @param func �㳰��catch���줿��ŵ�ξ�����ɽ���ղ�Ū�ʥ�å�����
+        /** 例外を報告する。
+         *  例外をcatchしたときに、例外がthrowされたときの状況と
+         *  例外をcatchしたときの状況の両方をレポートする目的で用いられる。
+         *  @param file 例外がcatchされたファイルの名前
+         *  @param line 例外がcatchされた地点の行番号
+         *  @param func 例外がcatchされた辞典の状況を表す付加的なメッセージ
          */
         virtual string        report(const string& file, int line, const string& msg="") const;
     

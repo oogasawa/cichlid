@@ -93,16 +93,16 @@ namespace CIC {
     }
 
 
-    /** �����ΤΤ����ΰ�ǵ����������Ѱۤο���Poissonʬ�ۤ˽�����ΤȤ��롣
-        Poissonʬ�ۤ����夢���ꡢ�����Τ�����������Ѱ۲����Ϳ���롣
-        Ϳ����줿����������Ѱۤ������Τ˰��ͤ�ʬ�ۤ����롣
+    /** 染色体のある領域で起こる突然変異の数はPoisson分布に従うものとする。
+        Poisson分布は世代あたり、染色体あたりの突然変異回数を与える。
+        与えられた回数の突然変異を染色体に一様に分布させる。
     */
     void
     IsmNRec::
     mutate(void)
     {
 
-        unsigned int num = rand_Poisson(getLambda()); // �����Ѱۤβ��
+        unsigned int num = rand_Poisson(getLambda()); // 突然変異の回数
 
         for (size_type i=0; i<num; i++) {
             entity_.insert(UTILS::rand_Flat(getRangeFrom(), getRangeTo()));

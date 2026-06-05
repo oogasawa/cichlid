@@ -80,9 +80,9 @@ namespace UTILS {
         }
 
         /** 
-         *  �������r��c��ΰ��֤�����val�򥻥åȤ��롣
-         *  ����ιԤ��礭����r��꾮�����ä��ꡢ���������礭����c��꾮�����ä����ˤϡ�
-         *  ������礭������ưŪ���ѹ�����롣
+         *  行列中のr行c列の位置に要素valをセットする。
+         *  行列の行の大きさがrより小さかったり、行列の列の大きさがcより小さかった場合には、
+         *  行列の大きさが自動的に変更される。
          */
         void    addElement(const size_type r, const size_type c, const T& val) 
         {
@@ -101,16 +101,16 @@ namespace UTILS {
             entity_[index] = val;
         }
 
-        /// addElement(r, c)��Ʊ��
+        /// addElement(r, c)と同義
         void    set(const size_type r, const size_type c, const T& val) { addElement(r, c, val); }
 
-        /** ��������ǤؤΥ�������.
-         *  �������r��c������Ǥ��֤���
-         *  �����ǻ��ꤵ�줿���Ǥ�¸�ߤ��ʤ��ä���硢����γ�ĥ�ϹԤ�줺���㳰�����Ф��롣
-         *  @param r �����������������Ǥι��ֹ档
-         *  @param c ���Ǥ����ֹ档
-         *  @note  ���ֹ桢���ֹ�Ȥ�0����Ϥޤ������Ǥ��롣
-         *  @exception RecoverableException(ARGUMENT) �������ͤ�������礭����ۤ��Ƥ��롣
+        /** 行列の要素へのアクセス.
+         *  行列中のr行c列の要素を返す。
+         *  引数で指定された要素が存在しなかった場合、行列の拡張は行われず、例外を送出する。
+         *  @param r アクセスしたい要素の行番号。
+         *  @param c 要素の列番号。
+         *  @note  行番号、列番号とも0から始まる整数である。
+         *  @exception RecoverableException(ARGUMENT) 引数の値が行列の大きさを越えている。
          */
         T&       at(const size_type r, const size_type c)       { 
             if (r < nRows() && c == 0) {
@@ -138,13 +138,13 @@ namespace UTILS {
             }
         }
 
-        /** ��������ǤؤΥ�������.
-         *  �������r��c������Ǥ��֤���
-         *  �����ǻ��ꤵ�줿���Ǥ�¸�ߤ��ʤ��ä���硢����γ�ĥ�ϹԤ�줺���㳰�����Ф��롣
-         *  @param r �����������������Ǥι��ֹ档
-         *  @param c ���Ǥ����ֹ档
-         *  @note  ���ֹ桢���ֹ�Ȥ�0����Ϥޤ������Ǥ��롣
-         *  @exception RecoverableException(ARGUMENT) �������ͤ�������礭����ۤ��Ƥ��롣
+        /** 行列の要素へのアクセス.
+         *  行列中のr行c列の要素を返す。
+         *  引数で指定された要素が存在しなかった場合、行列の拡張は行われず、例外を送出する。
+         *  @param r アクセスしたい要素の行番号。
+         *  @param c 要素の列番号。
+         *  @note  行番号、列番号とも0から始まる整数である。
+         *  @exception RecoverableException(ARGUMENT) 引数の値が行列の大きさを越えている。
          */
         const T& at(const size_type r, const size_type c) const  { 
             if (r < nRows() && c == 0) {
